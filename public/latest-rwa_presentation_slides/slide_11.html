@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 11: Internal Transformation Concept</title>
+  <meta name="description" content="Fold 1 - Modernizing RWA Through Intelligence with the i5 Model">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    /* Additional styles specific to this slide */
+    .i5-component {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+    
+    .i5-title {
+      font-family: 'SF Pro Display', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 4px;
+      display: flex;
+      align-items: center;
+    }
+    
+    .i5-icon {
+      color: var(--primary-color);
+      margin-right: 8px;
+      min-width: 18px;
+    }
+    
+    .i5-icon .lucide-icon {
+      width: 16px;
+      height: 16px;
+      stroke: var(--primary-color);
+    }
+    
+    .metrics-box {
+      background: var(--bg-quaternary);
+      color: white;
+      padding: 16px;
+      margin-top: 12px;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    
+    @media (max-width: 768px) {
+      .metrics-box {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 12px;
+      }
+    }
+    
+    .metric-item {
+      background: rgba(0, 195, 204, 0.1);
+      padding: 12px;
+      border-radius: 6px;
+      border-left: 3px solid var(--primary-color);
+      text-align: left;
+      transition: all 0.2s ease;
+    }
+    
+    .metric-item:hover {
+      background: rgba(0, 195, 204, 0.2);
+      transform: translateY(-1px);
+    }
+    
+    .metric-label {
+      font-size: 10px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+      display: block;
+    }
+    
+    .metric-value {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin: 6px 0 4px 0;
+      display: block;
+      line-height: 1.1;
+    }
+    
+    .metric-description {
+      font-size: 9px;
+      color: rgba(255, 255, 255, 0.6);
+      font-weight: 400;
+      line-height: 1.2;
+    }
+    
+    .workflow-container {
+      background: var(--bg-tertiary);
+      padding: 15px;
+      border-radius: 4px;
+      margin-top: 10px;
+    }
+    
+    .workflow-section {
+      margin-bottom: 15px;
+    }
+    
+    .workflow-section:last-child {
+      margin-bottom: 0;
+    }
+    
+    .workflow-label {
+      font-weight: 600;
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: var(--primary-color);
+    }
+    
+    .workflow-steps {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .workflow-step {
+      background: var(--bg-quaternary);
+      padding: 8px;
+      border-radius: 4px;
+      text-align: center;
+      flex: 1;
+      font-size: 11px;
+    }
+    
+    .workflow-step-icon {
+      color: var(--primary-color);
+      margin-bottom: 4px;
+    }
+    
+    .workflow-arrow {
+      color: var(--primary-color);
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#navigation" class="skip-link">Skip to navigation</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 11: Internal Transformation Concept">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">Fold 1 - Internal Transformation Concept</h1>
+          <h2 class="subtitle">Modernizing RWA Through Intelligence</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-12 gap-3" style="height: calc(100% - 90px);">
+        <div class="col-span-12 lg:col-span-7 flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            <p class="mb-2 text-sm">Internal transformation revolutionizes RWA's operations through the i5 Model implementation, creating an intelligent ecosystem that transforms project delivery. This positions RWA as a living demonstration of transformation benefits.</p>
+            
+            <div class="grid grid-cols-2 gap-3 flex-grow">
+              <div class="i5-component">
+                <h3 class="i5-title">
+                  <i data-lucide="database" class="i5-icon lucide-icon" aria-hidden="true"></i>
+                  <span>i5 Yards - Intelligence Foundation</span>
+                </h3>
+                <p class="text-xs">Deploy semantic data platform connecting all project information, creating unified intelligence that enables <span class="highlight">90% faster</span> decision-making.</p>
+              </div>
+              
+              <div class="i5-component">
+                <h3 class="i5-title">
+                  <i data-lucide="box" class="i5-icon lucide-icon" aria-hidden="true"></i>
+                  <span>i5 Blocks - Generative Engine</span>
+                </h3>
+                <p class="text-xs">Implement AI-powered design optimization generating <span class="highlight">3,000+</span> options in seconds. Design productivity increases <span class="highlight">10x</span>.</p>
+              </div>
+              
+              <div class="i5-component">
+                <h3 class="i5-title">
+                  <i data-lucide="view" class="i5-icon lucide-icon" aria-hidden="true"></i>
+                  <span>i5 Assets - Experience Revolution</span>
+                </h3>
+                <p class="text-xs">Transform client engagement through immersive VR/AR experiences that reduce change orders by <span class="highlight">70%</span>.</p>
+              </div>
+              
+              <div class="i5-component">
+                <h3 class="i5-title">
+                  <i data-lucide="network" class="i5-icon lucide-icon" aria-hidden="true"></i>
+                  <span>Integrated Operations</span>
+                </h3>
+                <p class="text-xs">Connected systems eliminate <span class="highlight">35%</span> coordination overhead while predictive analytics prevent <span class="highlight">60%</span> of typical delays.</p>
+              </div>
+            </div>
+            
+            <div class="metrics-box mt-auto">
+              <div class="metric-item">
+                <div class="metric-label">Design Time</div>
+                <div class="metric-value">-95%</div>
+                <div class="metric-description">AI generates designs 20x faster than manual processes</div>
+              </div>
+              
+              <div class="metric-item">
+                <div class="metric-label">Coordination Effort</div>
+                <div class="metric-value">35%→5%</div>
+                <div class="metric-description">Automated workflows reduce manual coordination</div>
+              </div>
+              
+              <div class="metric-item">
+                <div class="metric-label">Decision Speed</div>
+                <div class="metric-value">10x faster</div>
+                <div class="metric-description">Real-time data enables instant decision making</div>
+              </div>
+              
+              <div class="metric-item">
+                <div class="metric-label">Knowledge Reuse</div>
+                <div class="metric-value">80% vs 10%</div>
+                <div class="metric-description">Intelligent systems capture and reapply learnings</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-5 flex flex-col h-full">
+          <img src="../images/lattice-structure-tower.png" 
+               alt="Digital transformation visualization showing interconnected systems" 
+               class="border border-gray-300 mb-2" 
+               style="height: 300px; width: 100%; object-fit: cover;">
+          
+          <div class="content-box flex-grow">
+            <h3 class="text-base font-semibold mb-2 border-b-2 border-teal-400 pb-1">Workflow Transformation</h3>
+            
+            <div class="workflow-container">
+              <div class="workflow-section">
+                <div class="workflow-label">Before: Sequential & Manual</div>
+                <div class="workflow-steps">
+                  <div class="workflow-step">
+                    <i data-lucide="pencil" class="workflow-step-icon lucide-icon w-4 h-4" aria-hidden="true"></i>
+                    <div>Manual Design</div>
+                  </div>
+                  <span class="workflow-arrow">→</span>
+                  <div class="workflow-step">
+                    <i data-lucide="file-text" class="workflow-step-icon lucide-icon w-4 h-4" aria-hidden="true"></i>
+                    <div>Documentation</div>
+                  </div>
+                  <span class="workflow-arrow">→</span>
+                  <div class="workflow-step">
+                    <i data-lucide="users" class="workflow-step-icon lucide-icon w-4 h-4" aria-hidden="true"></i>
+                    <div>Coordination</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="workflow-section">
+                <div class="workflow-label">After: Integrated & Intelligent</div>
+                <div class="workflow-steps">
+                  <div class="workflow-step">
+                    <i data-lucide="cpu" class="workflow-step-icon lucide-icon w-4 h-4" aria-hidden="true"></i>
+                    <div>AI Design</div>
+                  </div>
+                  <span class="workflow-arrow">↔</span>
+                  <div class="workflow-step">
+                    <i data-lucide="database" class="workflow-step-icon lucide-icon w-4 h-4" aria-hidden="true"></i>
+                    <div>Live Data</div>
+                  </div>
+                  <span class="workflow-arrow">↔</span>
+                  <div class="workflow-step">
+                    <i data-lucide="zap" class="workflow-step-icon lucide-icon w-4 h-4" aria-hidden="true"></i>
+                    <div>Auto-Sync</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Currently viewing slide 11 of 20: Internal Transformation Concept - Modernizing RWA Through Intelligence</span>
+  </div>
+  
+  <!-- Keyboard Navigation Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1.5
+        }
+      });
+      
+      // Keyboard navigation
+      document.addEventListener('keydown', function(e) {
+        const currentSlide = 11;
+        const totalSlides = 20;
+        
+        switch(e.key) {
+          case 'ArrowLeft':
+            if (currentSlide > 1) {
+              window.location.href = './slide_10.html';
+            }
+            break;
+          case 'ArrowRight':
+            if (currentSlide < totalSlides) {
+              window.location.href = './slide_12.html';
+            }
+            break;
+          case 'Home':
+            e.preventDefault();
+            window.location.href = './slide_01.html';
+            break;
+          case 'End':
+            e.preventDefault();
+            window.location.href = './slide_20.html';
+            break;
+          case 'Escape':
+            window.location.href = './index.html';
+            break;
+          case '?':
+            e.preventDefault();
+            alert('Keyboard shortcuts:\n' +
+                  '← Arrow Left: Previous slide\n' +
+                  '→ Arrow Right: Next slide\n' +
+                  'Home: First slide\n' +
+                  'End: Last slide\n' +
+                  'Escape: Return to index');
+            break;
+        }
+      });
+      
+      // Announce page load to screen readers
+      const announcement = document.getElementById('slide-announcement');
+      if (announcement) {
+        announcement.textContent = 'Loaded slide 11 of 20: Internal Transformation Concept - Modernizing RWA Through Intelligence';
+      }
+    });
+  </script>
+</body>
+</html>

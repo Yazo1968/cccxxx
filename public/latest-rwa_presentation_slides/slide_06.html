@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 6: Emerging Risks</title>
+  <meta name="description" content="Competitive threats accelerating as technology redefines industry capabilities">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js needed for this slide -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+  
+  <style>
+    /* Additional styles specific to this slide */
+    .risk-item {
+      margin-bottom: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .risk-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    
+    .risk-title {
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      margin-bottom: 3px;
+    }
+    
+    .risk-icon {
+      color: var(--primary-color);
+      margin-right: 10px;
+      min-width: 20px;
+    }
+    
+    .risk-icon .lucide-icon {
+      width: 16px;
+      height: 16px;
+      stroke: var(--primary-color);
+    }
+    
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#navigation" class="skip-link">Skip to navigation</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 6: Emerging Risks to RWA's Position">
+    <div class="slide-container p-5 grid grid-cols-12 gap-3">
+      <div class="col-span-12">
+        <h1 class="title">Emerging Risks to RWA's Position</h1>
+        <h2 class="subtitle">Competitive Threats Accelerating</h2>
+      </div>
+      
+      <div class="col-span-12 lg:col-span-7">
+        <div class="content-box">
+          <p class="mb-2 text-sm">Multiple converging threats challenge RWA's market position, requiring immediate strategic response as technology redefines industry capabilities.</p>
+          
+          <div class="risk-item">
+            <div class="risk-title">
+              <i data-lucide="globe" class="risk-icon lucide-icon" aria-hidden="true"></i>
+              <span>Tech-Forward Competitors</span>
+            </div>
+            <p class="text-sm">International firms entering GCC markets with integrated platforms offer <span class="highlight">30% faster</span> delivery and <span class="highlight">20% lower</span> costs through technology leverage.</p>
+          </div>
+          
+          <div class="risk-item">
+            <div class="risk-title">
+              <i data-lucide="rocket" class="risk-icon lucide-icon" aria-hidden="true"></i>
+              <span>New Market Entrants</span>
+            </div>
+            <p class="text-sm">Technology-construction hybrid offerings captured <span class="highlight">12% market share</span> in premium segments within 18 months of launch.</p>
+          </div>
+          
+          <div class="risk-item">
+            <div class="risk-title">
+              <i data-lucide="users" class="risk-icon lucide-icon" aria-hidden="true"></i>
+              <span>Talent Migration</span>
+            </div>
+            <p class="text-sm">Traditional consultancies report <span class="highlight">25% higher</span> turnover rates as talent gravitates toward tech-enabled organizations.</p>
+          </div>
+          
+          <div class="risk-item">
+            <div class="risk-title">
+              <i data-lucide="trending-up" class="risk-icon lucide-icon" aria-hidden="true"></i>
+              <span>Margin Compression</span>
+            </div>
+            <p class="text-sm">Traditional firms face <span class="highlight">15-20% margin pressure</span> as they cannot achieve productivity improvements to offset pricing demands.</p>
+          </div>
+        </div>
+        
+        <div class="metrics-box">
+          <h3 class="metrics-title">Competitive Intelligence</h3>
+          <div class="metrics-grid">
+            <div class="metric-item">
+              <span class="metric-value">5</span>
+              <span class="text-sm">tech competitors entering GCC</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">35%</span>
+              <span class="text-sm">of RFPs require digital capabilities</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">2-3%</span>
+              <span class="text-sm">market share lost annually</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">20%</span>
+              <span class="text-sm">premium project access declining</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-span-12 lg:col-span-5">
+        <img src="../images/angular-modular-building.png" 
+             alt="Angular modular architecture representing emerging competitive landscape" 
+             class="border border-gray-300" 
+             style="height: 240px; width: 100%; object-fit: cover;">
+        
+        <div class="content-box" style="margin-top: 12px; height: 250px; display: flex; flex-direction: column;">
+          <h3 class="text-lg font-semibold mb-2 border-b-2 border-teal-400 pb-1">Competitive Landscape Matrix</h3>
+          <div style="height: 200px; position: relative;" role="img" aria-label="Scatter plot showing competitive positioning of tech-enabled competitors vs traditional firms">
+            <canvas id="competitiveMatrix" aria-hidden="true"></canvas>
+          </div>
+          
+          <!-- Accessible data table for screen readers -->
+          <table class="sr-only">
+            <caption>Competitive Landscape Matrix - Technology Capability vs Market Premium Position</caption>
+            <thead>
+              <tr>
+                <th>Company Type</th>
+                <th>Technology Capability</th>
+                <th>Market Premium Position</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Tech-Enabled Competitors</td>
+                <td>High (70-90%)</td>
+                <td>High (70-90%)</td>
+              </tr>
+              <tr>
+                <td>Traditional Firms</td>
+                <td>Low (30-50%)</td>
+                <td>Low (30-50%)</td>
+              </tr>
+              <tr>
+                <td>RWA Current</td>
+                <td>Medium (60%)</td>
+                <td>Low (40%)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Currently viewing slide 6 of 20: Emerging Risks to RWA's Position</span>
+  </div>
+  
+  <!-- Keyboard Navigation and Chart Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1.5
+        }
+      });
+      
+      // Report height to parent window
+      const reportHeight = () => {
+        try {
+          const doc = document;
+          let maxBottom = 0;
+          try {
+            const nodes = doc.body ? doc.body.querySelectorAll('*') : [];
+            nodes.forEach((el) => {
+              const r = el.getBoundingClientRect?.();
+              if (r && Number.isFinite(r.bottom)) {
+                if (r.bottom > maxBottom) maxBottom = r.bottom;
+              }
+            });
+          } catch {}
+          const heights = [
+            doc.body?.scrollHeight || 0,
+            doc.documentElement?.scrollHeight || 0,
+            doc.body?.offsetHeight || 0,
+            doc.documentElement?.offsetHeight || 0,
+            doc.documentElement?.clientHeight || 0,
+            maxBottom || 0
+          ];
+          const h = Math.ceil(Math.max(...heights)) + 24;
+          if (window.parent) {
+            window.parent.postMessage({ type: 'IFRAME_CONTENT_HEIGHT', height: h }, '*');
+          }
+        } catch {}
+      };
+      
+      // Initialize the competitive landscape scatter plot
+      const ctx = document.getElementById('competitiveMatrix');
+      if (ctx) {
+        const competitiveMatrix = new Chart(ctx.getContext('2d'), {
+        type: 'scatter',
+        data: {
+          datasets: [
+            {
+              label: 'Tech-Enabled Competitors',
+              data: [
+                { x: 0.8, y: 0.7 },
+                { x: 0.9, y: 0.8 },
+                { x: 0.7, y: 0.9 },
+                { x: 0.85, y: 0.75 },
+                { x: 0.75, y: 0.85 }
+              ],
+              backgroundColor: '#00C3CC',
+              pointRadius: 8,
+              pointHoverRadius: 10
+            },
+            {
+              label: 'Traditional Firms',
+              data: [
+                { x: 0.3, y: 0.4 },
+                { x: 0.4, y: 0.3 },
+                { x: 0.5, y: 0.4 },
+                { x: 0.4, y: 0.5 },
+                { x: 0.3, y: 0.3 }
+              ],
+              backgroundColor: 'rgba(255, 255, 255, 0.8)',
+              pointRadius: 8,
+              pointHoverRadius: 10
+            },
+            {
+              label: 'RWA Current',
+              data: [
+                { x: 0.6, y: 0.4 }
+              ],
+              backgroundColor: 'rgba(255, 255, 255, 0.8)',
+              borderColor: '#00C3CC',
+              borderWidth: 2,
+              pointRadius: 10,
+              pointHoverRadius: 12,
+              pointStyle: 'triangle'
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: {
+              title: {
+                display: true,
+                text: 'Technology Capability',
+                color: '#FFFFFF',
+                font: {
+                  family: 'SF Pro Display',
+                  size: 12
+                }
+              },
+              min: 0,
+              max: 1,
+              ticks: {
+                callback: function(value) {
+                  if (value === 0) return 'Low';
+                  if (value === 0.5) return 'Medium';
+                  if (value === 1) return 'High';
+                  return '';
+                },
+                color: '#FFFFFF',
+                font: {
+                  family: 'SF Pro Display'
+                }
+              },
+              grid: {
+                color: 'rgba(255, 255, 255, 0.1)'
+              }
+            },
+            y: {
+              title: {
+                display: true,
+                text: 'Market Premium Position',
+                color: '#FFFFFF',
+                font: {
+                  family: 'SF Pro Display',
+                  size: 12
+                }
+              },
+              min: 0,
+              max: 1,
+              ticks: {
+                callback: function(value) {
+                  if (value === 0) return 'Low';
+                  if (value === 0.5) return 'Medium';
+                  if (value === 1) return 'High';
+                  return '';
+                },
+                color: '#FFFFFF',
+                font: {
+                  family: 'SF Pro Display'
+                }
+              },
+              grid: {
+                color: 'rgba(255, 255, 255, 0.1)'
+              }
+            }
+          },
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                color: '#FFFFFF',
+                font: {
+                  family: 'SF Pro Display',
+                  size: 11
+                }
+              }
+            },
+            tooltip: {
+              callbacks: {
+                label: function(context) {
+                  let label = context.dataset.label || '';
+                  if (label) {
+                    label += ': ';
+                  }
+                  if (context.parsed.x !== null && context.parsed.y !== null) {
+                    const xValue = context.parsed.x < 0.4 ? 'Low' : context.parsed.x < 0.7 ? 'Medium' : 'High';
+                    const yValue = context.parsed.y < 0.4 ? 'Low' : context.parsed.y < 0.7 ? 'Medium' : 'High';
+                    label += `Tech: ${xValue}, Position: ${yValue}`;
+                  }
+                  return label;
+                }
+              }
+            }
+          }
+        }
+        });
+        
+        // Report height after chart initialization
+        setTimeout(reportHeight, 50);
+        setTimeout(reportHeight, 150);
+        setTimeout(reportHeight, 300);
+        setTimeout(reportHeight, 600);
+      }
+      
+      // Keyboard navigation
+      document.addEventListener('keydown', function(e) {
+        const currentSlide = 6;
+        const totalSlides = 20;
+        
+        switch(e.key) {
+          case 'ArrowLeft':
+            if (currentSlide > 1) {
+              window.location.href = './slide_05.html';
+            }
+            break;
+          case 'ArrowRight':
+            if (currentSlide < totalSlides) {
+              window.location.href = './slide_07.html';
+            }
+            break;
+          case 'Home':
+            e.preventDefault();
+            window.location.href = './slide_01.html';
+            break;
+          case 'End':
+            e.preventDefault();
+            window.location.href = './slide_20.html';
+            break;
+          case 'Escape':
+            window.location.href = './index.html';
+            break;
+          case '?':
+            e.preventDefault();
+            alert('Keyboard shortcuts:\n' +
+                  '← Arrow Left: Previous slide\n' +
+                  '→ Arrow Right: Next slide\n' +
+                  'Home: First slide\n' +
+                  'End: Last slide\n' +
+                  'Escape: Return to index');
+            break;
+        }
+      });
+      
+      // Announce page load to screen readers
+      const announcement = document.getElementById('slide-announcement');
+      if (announcement) {
+        announcement.textContent = 'Loaded slide 6 of 20: Emerging Risks to RWA\'s Position - Competitive Threats Accelerating';
+      }
+    });
+  </script>
+</body>
+</html>
+

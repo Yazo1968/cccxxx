@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 8: The Fundamental Question</title>
+  <meta name="description" content="Strategic Crossroads for RWA - The decision that will determine market position for the next decade">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    /* Additional styles specific to this slide */
+    .central-question {
+      background: var(--bg-quaternary);
+      color: white;
+      padding: 10px;
+      text-align: center;
+      margin: 8px 0;
+      border-left: 5px solid var(--primary-color);
+      border-radius: 2px;
+    }
+    
+    .decision-box {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      padding: 8px;
+      margin-bottom: 6px;
+      border-radius: 2px;
+    }
+    
+    .decision-title {
+      font-family: 'SF Pro Display', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 3px;
+      display: flex;
+      align-items: center;
+    }
+    
+    .decision-icon {
+      color: var(--primary-color);
+      margin-right: 8px;
+      min-width: 16px;
+    }
+    
+    .decision-icon .lucide-icon {
+      width: 14px;
+      height: 14px;
+      stroke: var(--primary-color);
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#navigation" class="skip-link">Skip to navigation</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 8: The Fundamental Question">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">The Fundamental Question</h1>
+          <h2 class="subtitle">Strategic Crossroads for RWA</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-12 gap-3" style="height: calc(100% - 90px);">
+        <div class="col-span-12 lg:col-span-7 flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            <p class="mb-2 text-sm">RWA faces a defining strategic decision that will determine its market position for the next decade. The choice made today shapes organizational trajectory and competitive viability.</p>
+            
+            <div class="central-question">
+              <p class="text-base font-semibold">"Should RWA transform from a traditional consultancy to a technology-enabled market leader, and if so, what is the optimal approach?"</p>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-2 mt-2 flex-grow">
+              <div class="decision-box">
+                <h3 class="decision-title">
+                  <i data-lucide="maximize-2" class="decision-icon lucide-icon" aria-hidden="true"></i>
+                  <span>Transformation Scope</span>
+                </h3>
+                <p class="text-xs">Determining whether to pursue incremental technology adoption or comprehensive organizational transformation.</p>
+              </div>
+              
+              <div class="decision-box">
+                <h3 class="decision-title">
+                  <i data-lucide="coins" class="decision-icon lucide-icon" aria-hidden="true"></i>
+                  <span>Profit Utilization Scale</span>
+                </h3>
+                <p class="text-xs">Options ranging from AED 10M for basic digitization to AED 30M for market leadership positioning.</p>
+              </div>
+              
+              <div class="decision-box">
+                <h3 class="decision-title">
+                  <i data-lucide="settings" class="decision-icon lucide-icon" aria-hidden="true"></i>
+                  <span>Capability Development</span>
+                </h3>
+                <p class="text-xs">Building versus partnering decisions impacting speed to market and long-term differentiation.</p>
+              </div>
+              
+              <div class="decision-box">
+                <h3 class="decision-title">
+                  <i data-lucide="target" class="decision-icon lucide-icon" aria-hidden="true"></i>
+                  <span>Market Positioning</span>
+                </h3>
+                <p class="text-xs">Choosing between defensive technology adoption and offensive market leadership strategies.</p>
+              </div>
+            </div>
+            
+            <!-- Additional content for balance -->
+            <div class="mt-auto pt-2 border-t border-gray-600">
+              <div class="flex justify-between text-xs text-gray-400">
+                <span>Decision Timeline: Q1 2024</span>
+                <span>Impact: 10-Year Market Position</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-5 flex flex-col h-full">
+          <img src="../images/diamond-pattern-office.png" 
+               alt="Modern office building representing strategic decision-making" 
+               class="border border-gray-300" 
+               style="height: 280px; width: 100%; object-fit: cover;">
+          
+          <div class="content-box flex-grow" style="margin-top: 8px; display: flex; flex-direction: column; height: 280px;">
+            <h3 class="text-base font-semibold mb-1 border-b-2 border-teal-400 pb-1">Decision Tree</h3>
+            <div style="flex: 1; height: 240px;">
+              <canvas id="decisionTree" style="width: 100%; height: 100%;"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Currently viewing slide 8 of 20: The Fundamental Question</span>
+  </div>
+  
+  <!-- Chart Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1.5
+        }
+      });
+      
+      // Report height to parent window
+      const reportHeight = () => {
+        try {
+          const doc = document;
+          let maxBottom = 0;
+          try {
+            const nodes = doc.body ? doc.body.querySelectorAll('*') : [];
+            nodes.forEach((el) => {
+              const r = el.getBoundingClientRect?.();
+              if (r && Number.isFinite(r.bottom)) {
+                if (r.bottom > maxBottom) maxBottom = r.bottom;
+              }
+            });
+          } catch {}
+          const heights = [
+            doc.body?.scrollHeight || 0,
+            doc.documentElement?.scrollHeight || 0,
+            doc.body?.offsetHeight || 0,
+            doc.documentElement?.offsetHeight || 0,
+            doc.documentElement?.clientHeight || 0,
+            maxBottom || 0
+          ];
+          const h = Math.ceil(Math.max(...heights)) + 24;
+          if (window.parent) {
+            window.parent.postMessage({ type: 'IFRAME_CONTENT_HEIGHT', height: h }, '*');
+          }
+        } catch {}
+      };
+      
+      // Draw decision tree
+      const canvas = document.getElementById('decisionTree');
+      if (canvas) {
+        const ctx = canvas.getContext('2d');
+        
+        // Set canvas dimensions with higher DPI for crisp rendering
+        const dpr = window.devicePixelRatio || 1;
+        const rect = canvas.getBoundingClientRect();
+        canvas.width = rect.width * dpr;
+        canvas.height = rect.height * dpr;
+        ctx.scale(dpr, dpr);
+        
+        const width = rect.width;
+        const height = rect.height;
+        
+        // Clear canvas
+        ctx.clearRect(0, 0, width, height);
+        
+        // Colors
+        const primaryColor = '#00C3CC';
+        const bgDark = '#1e2328';
+        const bgMedium = '#2a2f35';
+        const textWhite = '#FFFFFF';
+        const textGray = '#a0a0a0';
+        const lineColor = 'rgba(0, 195, 204, 0.4)';
+        
+        // Helper function to draw rounded rectangle
+        function drawRoundedRect(x, y, w, h, radius, fillColor, strokeColor = null) {
+          ctx.beginPath();
+          ctx.moveTo(x + radius, y);
+          ctx.lineTo(x + w - radius, y);
+          ctx.quadraticCurveTo(x + w, y, x + w, y + radius);
+          ctx.lineTo(x + w, y + h - radius);
+          ctx.quadraticCurveTo(x + w, y + h, x + w - radius, y + h);
+          ctx.lineTo(x + radius, y + h);
+          ctx.quadraticCurveTo(x, y + h, x, y + h - radius);
+          ctx.lineTo(x, y + radius);
+          ctx.quadraticCurveTo(x, y, x + radius, y);
+          ctx.closePath();
+          
+          if (fillColor) {
+            ctx.fillStyle = fillColor;
+            ctx.fill();
+          }
+          if (strokeColor) {
+            ctx.strokeStyle = strokeColor;
+            ctx.lineWidth = 2;
+            ctx.stroke();
+          }
+        }
+        
+        // Helper function to draw connecting lines
+        function drawConnection(x1, y1, x2, y2, curved = true) {
+          ctx.strokeStyle = lineColor;
+          ctx.lineWidth = 2;
+          ctx.setLineDash([]);
+          ctx.beginPath();
+          ctx.moveTo(x1, y1);
+          
+          if (curved) {
+            const cp1x = x1;
+            const cp1y = y1 + (y2 - y1) / 3;
+            const cp2x = x2;
+            const cp2y = y1 + (y2 - y1) * 2 / 3;
+            ctx.bezierCurveTo(cp1x, cp1y, cp2x, cp2y, x2, y2);
+          } else {
+            ctx.lineTo(x2, y2);
+          }
+          ctx.stroke();
+        }
+        
+        // Main question node
+        const mainNodeWidth = 140;
+        const mainNodeHeight = 32;
+        const mainNodeX = width / 2 - mainNodeWidth / 2;
+        const mainNodeY = 10;
+        
+        // Draw main node with gradient
+        const gradient = ctx.createLinearGradient(mainNodeX, mainNodeY, mainNodeX, mainNodeY + mainNodeHeight);
+        gradient.addColorStop(0, primaryColor);
+        gradient.addColorStop(1, '#00a3a8');
+        drawRoundedRect(mainNodeX, mainNodeY, mainNodeWidth, mainNodeHeight, 5, gradient);
+        
+        // Main node text
+        ctx.fillStyle = bgDark;
+        ctx.font = 'bold 12px "SF Pro Display", -apple-system, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('TRANSFORM RWA?', width / 2, mainNodeY + mainNodeHeight / 2);
+        
+        // Branch labels
+        ctx.font = '10px "SF Pro Display", -apple-system, sans-serif';
+        ctx.fillStyle = primaryColor;
+        ctx.fillText('YES', width / 2 - 35, mainNodeY + mainNodeHeight + 15);
+        ctx.fillText('NO', width / 2 + 35, mainNodeY + mainNodeHeight + 15);
+        
+        // Option nodes configuration
+        const optionY = 65;
+        const optionWidth = 95;
+        const optionHeight = 30;
+        const spacing = width / 4;
+        
+        const options = [
+          {
+            x: spacing - optionWidth / 2,
+            title: 'COMPREHENSIVE',
+            subtitle: 'Two-Fold Strategy',
+            color: primaryColor,
+            textColor: bgDark,
+            recommended: true
+          },
+          {
+            x: width / 2 - optionWidth / 2,
+            title: 'PARTNERSHIP',
+            subtitle: 'Tech Alliance',
+            color: bgMedium,
+            textColor: textWhite,
+            recommended: false
+          },
+          {
+            x: width - spacing - optionWidth / 2,
+            title: 'INCREMENTAL',
+            subtitle: 'Gradual Change',
+            color: bgMedium,
+            textColor: textWhite,
+            recommended: false
+          }
+        ];
+        
+        // Draw connections from main to options
+        drawConnection(width / 2 - 20, mainNodeY + mainNodeHeight, options[0].x + optionWidth / 2, optionY);
+        drawConnection(width / 2, mainNodeY + mainNodeHeight, options[1].x + optionWidth / 2, optionY);
+        drawConnection(width / 2 + 20, mainNodeY + mainNodeHeight, options[2].x + optionWidth / 2, optionY);
+        
+        // Draw option nodes
+        options.forEach(opt => {
+          // Node background
+          drawRoundedRect(opt.x, optionY, optionWidth, optionHeight, 4, opt.color);
+          
+          // Node text
+          ctx.fillStyle = opt.textColor;
+          ctx.font = 'bold 10px "SF Pro Display", -apple-system, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText(opt.title, opt.x + optionWidth / 2, optionY + 10);
+          
+          ctx.font = '8px "SF Pro Display", -apple-system, sans-serif';
+          ctx.fillText(opt.subtitle, opt.x + optionWidth / 2, optionY + 20);
+        });
+        
+        // Outcome boxes
+        const outcomeY = 110;
+        const outcomeHeight = 45;
+        
+        const outcomes = [
+          {
+            x: options[0].x,
+            lines: [
+              { text: 'Market Leader', color: textWhite },
+              { text: 'AED 44M Revenue', color: primaryColor },
+              { text: '2.5x Valuation', color: primaryColor }
+            ]
+          },
+          {
+            x: options[1].x,
+            lines: [
+              { text: 'Moderate Growth', color: textWhite },
+              { text: 'Shared Revenue', color: textGray },
+              { text: 'Dependency Risk', color: textGray }
+            ]
+          },
+          {
+            x: options[2].x,
+            lines: [
+              { text: 'Status Quo', color: textWhite },
+              { text: 'Limited Growth', color: textGray },
+              { text: 'Market Share Risk', color: '#ff6b6b' }
+            ]
+          }
+        ];
+        
+        // Draw outcome connections
+        options.forEach((opt, i) => {
+          ctx.strokeStyle = lineColor;
+          ctx.lineWidth = 1;
+          ctx.setLineDash([4, 4]);
+          ctx.beginPath();
+          ctx.moveTo(opt.x + optionWidth / 2, optionY + optionHeight);
+          ctx.lineTo(opt.x + optionWidth / 2, outcomeY);
+          ctx.stroke();
+        });
+        
+        // Draw outcome boxes
+        outcomes.forEach((outcome, i) => {
+          // Background
+          drawRoundedRect(outcome.x, outcomeY, optionWidth, outcomeHeight, 4, 'rgba(30, 35, 40, 0.5)');
+          
+          // Text
+          ctx.textAlign = 'center';
+          outcome.lines.forEach((line, lineIndex) => {
+            ctx.font = lineIndex === 0 ? '9px "SF Pro Display", -apple-system, sans-serif' : '8px "SF Pro Display", -apple-system, sans-serif';
+            ctx.fillStyle = line.color;
+            ctx.fillText(line.text, outcome.x + optionWidth / 2, outcomeY + 12 + lineIndex * 11);
+          });
+          
+          // Recommended badge
+          if (i === 0) {
+            const badgeY = outcomeY + outcomeHeight + 5;
+            const badgeWidth = 75;
+            const badgeHeight = 15;
+            const badgeX = outcome.x + (optionWidth - badgeWidth) / 2;
+            
+            drawRoundedRect(badgeX, badgeY, badgeWidth, badgeHeight, 3, primaryColor);
+            ctx.fillStyle = bgDark;
+            ctx.font = 'bold 8px "SF Pro Display", -apple-system, sans-serif';
+            ctx.fillText('RECOMMENDED', outcome.x + optionWidth / 2, badgeY + badgeHeight / 2 + 1);
+          }
+        });
+        
+        // Report height after canvas drawing
+        setTimeout(reportHeight, 50);
+        setTimeout(reportHeight, 150);
+        setTimeout(reportHeight, 300);
+      }
+    });
+    
+    // Keyboard navigation
+    document.addEventListener('keydown', function(e) {
+      const currentSlide = 8;
+      const totalSlides = 20;
+      
+      switch(e.key) {
+        case 'ArrowLeft':
+          if (currentSlide > 1) {
+            window.location.href = './slide_07.html';
+          }
+          break;
+        case 'ArrowRight':
+          if (currentSlide < totalSlides) {
+            window.location.href = './slide_09.html';
+          }
+          break;
+        case 'Home':
+          e.preventDefault();
+          window.location.href = './slide_01.html';
+          break;
+        case 'End':
+          e.preventDefault();
+          window.location.href = './slide_20.html';
+          break;
+        case 'Escape':
+          window.location.href = './index.html';
+          break;
+        case '?':
+          e.preventDefault();
+          alert('Keyboard shortcuts:\n' +
+                '← Arrow Left: Previous slide\n' +
+                '→ Arrow Right: Next slide\n' +
+                'Home: First slide\n' +
+                'End: Last slide\n' +
+                'Escape: Return to index');
+          break;
+      }
+    });
+    
+    // Announce page load to screen readers
+    const announcement = document.getElementById('slide-announcement');
+    if (announcement) {
+      announcement.textContent = 'Loaded slide 8 of 20: The Fundamental Question - Strategic Crossroads for RWA';
+    }
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 25: Board Decision Framework</title>
+  <meta name="description" content="Profit Utilization Decision - AED 29.5M for AED 300M Value Creation with 90-day critical path">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js needed for this slide -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+  
+  <style>
+    .decision-metric {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      padding: 10px;
+      margin-bottom: 8px;
+      border-radius: 2px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .metric-label {
+      font-weight: 500;
+      font-size: 13px;
+    }
+    
+    .metric-value {
+      color: var(--primary-color);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    
+    .critical-path {
+      background: rgba(0, 195, 204, 0.1);
+      border: 1px solid rgba(0, 195, 204, 0.3);
+      padding: 12px;
+      margin: 12px 0;
+      border-radius: 2px;
+    }
+    
+    .path-title {
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 8px;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+    }
+    
+    .path-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 6px;
+      font-size: 12px;
+    }
+    
+    .path-days {
+      background: var(--primary-color);
+      color: #393E46;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-weight: 600;
+      font-size: 10px;
+      margin-right: 8px;
+      min-width: 50px;
+      text-align: center;
+    }
+    
+    .decision-factors {
+      background: var(--bg-quaternary);
+      border: 1px solid var(--border-color);
+      padding: 12px;
+      margin: 12px 0;
+      border-radius: 2px;
+    }
+    
+    .factors-title {
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    
+    .factor-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 4px;
+      font-size: 12px;
+    }
+    
+    .factor-icon {
+      color: var(--primary-color);
+      margin-right: 6px;
+      margin-top: 2px;
+      min-width: 14px;
+    }
+    
+    .final-decision {
+      background: var(--bg-quaternary);
+      border: 2px solid var(--primary-color);
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 2px;
+      text-align: center;
+    }
+    
+    .decision-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 8px;
+    }
+    
+    .decision-text {
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+    
+    .next-meeting {
+      background: rgba(255, 230, 109, 0.1);
+      border: 1px solid rgba(255, 230, 109, 0.3);
+      padding: 10px;
+      margin-top: 15px;
+      border-radius: 2px;
+      text-align: center;
+    }
+    
+    .next-title {
+      font-weight: 600;
+      color: #FFE66D;
+      margin-bottom: 4px;
+    }
+    
+    .risk-reward-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+      font-size: 12px;
+    }
+    
+    .risk-reward-table th {
+      background: var(--bg-quaternary);
+      color: white;
+      padding: 8px;
+      text-align: left;
+      font-size: 13px;
+      border: 1px solid var(--border-color);
+    }
+    
+    .risk-reward-table td {
+      padding: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#navigation" class="skip-link">Skip to navigation</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 25: Board Decision Framework">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">Board Decision Framework & Immediate Actions</h1>
+          <h2 class="subtitle">Profit Utilization Decision: AED 29.5M for AED 300M Value Creation</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-12 gap-3" style="height: calc(100% - 90px);">
+        <div class="col-span-12 lg:col-span-7 flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            
+            <div class="grid grid-cols-2 gap-3 mb-2">
+              <div>
+                <h3 class="text-base font-semibold mb-2 border-b-2 border-teal-400 pb-1">Financial Decision Metrics</h3>
+                <div class="decision-metric">
+                  <span class="metric-label">NPV (at 12% WACC):</span>
+                  <span class="metric-value">AED 271M</span>
+                </div>
+                <div class="decision-metric">
+                  <span class="metric-label">Payback:</span>
+                  <span class="metric-value">Month 20</span>
+                </div>
+                <div class="decision-metric">
+                  <span class="metric-label">Break-even:</span>
+                  <span class="metric-value">Month 16</span>
+                </div>
+                <div class="decision-metric">
+                  <span class="metric-label">Exit Premium:</span>
+                  <span class="metric-value">30-50% by Month 24</span>
+                </div>
+              </div>
+              
+              <div>
+                <h3 class="text-base font-semibold mb-2 border-b-2 border-teal-400 pb-1">Risk-Adjusted Returns</h3>
+                <table class="risk-reward-table">
+                  <tbody>
+                    <tr>
+                      <td class="font-semibold">Expected Value:</td>
+                      <td class="metric-value">AED 485M</td>
+                    </tr>
+                    <tr>
+                      <td class="font-semibold">Minimum Outcome:</td>
+                      <td class="metric-value">AED 350M (1.75x)</td>
+                    </tr>
+                    <tr>
+                      <td class="font-semibold">Maximum Downside:</td>
+                      <td class="text-red-400">AED 29.5M (14.75%)</td>
+                    </tr>
+                    <tr>
+                      <td class="font-semibold">Risk/Reward Ratio:</td>
+                      <td class="metric-value">1:10</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            
+            <div class="critical-path">
+              <div class="path-title">
+                <i data-lucide="calendar" class="mr-2" style="width: 16px; height: 16px;"></i>
+                90-Day Critical Path
+              </div>
+              <div class="path-item">
+                <div class="path-days">Days 1-7</div>
+                <span>Board approval, steering committee formation</span>
+              </div>
+              <div class="path-item">
+                <div class="path-days">Days 8-21</div>
+                <span>Executive search launch (5 positions, AED 8-12M packages)</span>
+              </div>
+              <div class="path-item">
+                <div class="path-days">Days 22-45</div>
+                <span>Technology partner negotiations, pilot client selection</span>
+              </div>
+              <div class="path-item">
+                <div class="path-days">Days 46-60</div>
+                <span>Feasibility validation, team assembly</span>
+              </div>
+              <div class="path-item">
+                <div class="path-days">Days 61-90</div>
+                <span>Phase 1 deployment, first value capture</span>
+              </div>
+            </div>
+            
+            <div class="final-decision">
+              <div class="decision-title">The Decision</div>
+              <div class="decision-text">
+                <strong>Approve AED 29.5M Profit Utilization to capture AED 300M value creation, or accept inevitable margin compression and 20% market share loss to digital competitors.</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-5 flex flex-col h-full">
+          <div class="content-box flex-grow">
+            
+            <div class="decision-factors">
+              <div class="factors-title">Key Decision Factors</div>
+              <div class="factor-item">
+                <span class="factor-icon"><i data-lucide="clock" style="width: 14px; height: 14px;"></i></span>
+                <span>Market window: <span class="highlight">12-18 months</span> before positions solidify</span>
+              </div>
+              <div class="factor-item">
+                <span class="factor-icon"><i data-lucide="users" style="width: 14px; height: 14px;"></i></span>
+                <span>Competitor moves: <span class="highlight">3 regional peers</span> already transforming</span>
+              </div>
+              <div class="factor-item">
+                <span class="factor-icon"><i data-lucide="trending-up" style="width: 14px; height: 14px;"></i></span>
+                <span>Client demands: <span class="highlight">73%</span> requiring digital capabilities now</span>
+              </div>
+              <div class="factor-item">
+                <span class="factor-icon"><i data-lucide="user-x" style="width: 14px; height: 14px;"></i></span>
+                <span>Talent war: <span class="highlight">25%</span> higher turnover without tech leadership</span>
+              </div>
+            </div>
+            
+            <div style="height: 200px; margin: 15px 0;" role="img" aria-label="Risk-Reward ratio visualization chart">
+              <canvas id="riskRewardChart" aria-hidden="true"></canvas>
+            </div>
+            
+            <div style="height: 120px;" role="img" aria-label="Timeline urgency chart showing decreasing opportunity over time">
+              <canvas id="urgencyChart" aria-hidden="true"></canvas>
+            </div>
+            
+            <div class="next-meeting">
+              <div class="next-title">Next Meeting</div>
+              <p class="text-sm">30-day progress review with Phase 1 milestones</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Currently viewing slide 25: Board Decision Framework</span>
+  </div>
+  
+  <!-- Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1.5
+        }
+      });
+      
+      // Risk-Reward Chart
+      const riskCtx = document.getElementById('riskRewardChart');
+      if (riskCtx) {
+        const riskChart = new Chart(riskCtx.getContext('2d'), {
+          type: 'scatter',
+          data: {
+            datasets: [{
+              label: 'RWA Transformation',
+              data: [{
+                x: 29.5,
+                y: 485
+              }],
+              backgroundColor: '#00C3CC',
+              pointRadius: 12,
+              pointHoverRadius: 15
+            }, {
+              label: 'Status Quo',
+              data: [{
+                x: 0,
+                y: 160
+              }],
+              backgroundColor: '#FF6B6B',
+              pointRadius: 10,
+              pointHoverRadius: 12
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                position: 'bottom',
+                labels: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  }
+                }
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(context) {
+                    return context.dataset.label + ': Risk AED ' + context.raw.x + 'M, Reward AED ' + context.raw.y + 'M';
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                beginAtZero: true,
+                max: 40,
+                title: {
+                  display: true,
+                  text: 'Profit Utilization Risk (AED M)',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 12
+                  }
+                },
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              },
+              y: {
+                beginAtZero: true,
+                max: 500,
+                title: {
+                  display: true,
+                  text: 'Expected Value (AED M)',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 12
+                  }
+                },
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      // Timeline Urgency Chart
+      const urgencyCtx = document.getElementById('urgencyChart');
+      if (urgencyCtx) {
+        const urgencyChart = new Chart(urgencyCtx.getContext('2d'), {
+          type: 'line',
+          data: {
+            labels: ['Today', '6 Months', '12 Months', '18 Months'],
+            datasets: [{
+              label: 'Opportunity Score',
+              data: [100, 75, 45, 20],
+              backgroundColor: 'rgba(255, 107, 107, 0.2)',
+              borderColor: '#FF6B6B',
+              borderWidth: 3,
+              pointBackgroundColor: '#FF6B6B',
+              pointRadius: 6,
+              tension: 0.3
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                display: false
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(context) {
+                    return 'Opportunity: ' + context.raw + '%';
+                  }
+                }
+              }
+            },
+            scales: {
+              y: {
+                beginAtZero: true,
+                max: 100,
+                title: {
+                  display: true,
+                  text: 'Opportunity %',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 12
+                  }
+                },
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              },
+              x: {
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  }
+                },
+                grid: {
+                  display: false
+                }
+              }
+            }
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

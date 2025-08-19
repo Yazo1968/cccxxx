@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 23: Risk-Adjusted Valuation Scenarios</title>
+  <meta name="description" content="Three scenarios with probability-weighted outcomes showing base case AED 500M valuation">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js needed for this slide -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+  
+  <style>
+    .scenario-box {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 2px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .scenario-base {
+      background: var(--bg-quaternary);
+    }
+    
+    .scenario-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    
+    .scenario-title {
+      font-family: 'SF Pro Display', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--primary-color);
+    }
+    
+    .probability-badge {
+      background: var(--primary-color);
+      color: #393E46;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-weight: 600;
+      font-size: 11px;
+    }
+    
+    .scenario-metric {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+      font-size: 13px;
+    }
+    
+    .metric-label {
+      font-weight: 500;
+    }
+    
+    .metric-value {
+      color: var(--primary-color);
+      font-weight: 600;
+    }
+    
+    .assumptions-list {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .assumption-item {
+      font-size: 11px;
+      margin-bottom: 2px;
+      color: #CCCCCC;
+    }
+    
+    .sensitivity-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 11px;
+    }
+    
+    .sensitivity-table th {
+      background: var(--bg-quaternary);
+      color: white;
+      padding: 6px;
+      text-align: left;
+      font-size: 12px;
+      border: 1px solid var(--border-color);
+    }
+    
+    .sensitivity-table td {
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 11px;
+    }
+    
+    .impact-negative {
+      color: #FF6B6B;
+      font-weight: 600;
+    }
+    
+    .weighted-outcome {
+      background: rgba(0, 195, 204, 0.1);
+      border: 1px solid rgba(0, 195, 204, 0.3);
+      padding: 15px;
+      margin-top: 15px;
+      border-radius: 2px;
+      text-align: center;
+    }
+    
+    .weighted-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 5px;
+    }
+    
+    .weighted-value {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#navigation" class="skip-link">Skip to navigation</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 23: Risk-Adjusted Valuation Scenarios">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">Risk-Adjusted Valuation Scenarios</h1>
+          <h2 class="subtitle">Three Scenarios with Probability-Weighted Outcomes</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-12 gap-3" style="height: calc(100% - 90px);">
+        <div class="col-span-12 lg:col-span-8 flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            
+            <div class="grid grid-cols-3 gap-3 flex-grow">
+              <!-- Base Case -->
+              <div class="scenario-box scenario-base">
+                <div class="scenario-header">
+                  <div class="scenario-title">Base Case</div>
+                  <div class="probability-badge">60%</div>
+                </div>
+                
+                <div class="scenario-metric">
+                  <span class="metric-label">Valuation:</span>
+                  <span class="metric-value">AED 500M</span>
+                </div>
+                <div class="scenario-metric">
+                  <span class="metric-label">Revenue:</span>
+                  <span class="metric-value">AED 144M</span>
+                </div>
+                <div class="scenario-metric">
+                  <span class="metric-label">EBITDA:</span>
+                  <span class="metric-value">AED 40M (28%)</span>
+                </div>
+                <div class="scenario-metric">
+                  <span class="metric-label">Multiples:</span>
+                  <span class="text-sm">3.5x rev, 12.5x EBITDA</span>
+                </div>
+                
+                <div class="assumptions-list">
+                  <div class="assumption-item">• 75% user adoption</div>
+                  <div class="assumption-item">• 12-month tech deployment</div>
+                  <div class="assumption-item">• 100M base + 44M RWA-Tech</div>
+                </div>
+              </div>
+              
+              <!-- Conservative Case -->
+              <div class="scenario-box scenario-conservative">
+                <div class="scenario-header">
+                  <div class="scenario-title">Conservative</div>
+                  <div class="probability-badge">25%</div>
+                </div>
+                
+                <div class="scenario-metric">
+                  <span class="metric-label">Valuation:</span>
+                  <span class="metric-value">AED 400M</span>
+                </div>
+                <div class="scenario-metric">
+                  <span class="metric-label">Revenue:</span>
+                  <span class="metric-value">AED 130M</span>
+                </div>
+                <div class="scenario-metric">
+                  <span class="metric-label">EBITDA:</span>
+                  <span class="metric-value">AED 32M (25%)</span>
+                </div>
+                <div class="scenario-metric">
+                  <span class="metric-label">Multiples:</span>
+                  <span class="text-sm">3.0x rev, 11x EBITDA</span>
+                </div>
+                
+                <div class="assumptions-list">
+                  <div class="assumption-item">• 60% adoption</div>
+                  <div class="assumption-item">• 6-month delays</div>
+                  <div class="assumption-item">• Limited RWA-Tech growth</div>
+                </div>
+              </div>
+              
+              <!-- Optimistic Case -->
+              <div class="scenario-box scenario-optimistic">
+                <div class="scenario-header">
+                  <div class="scenario-title">Optimistic</div>
+                  <div class="probability-badge">15%</div>
+                </div>
+                
+                <div class="scenario-metric">
+                  <span class="metric-label">Valuation:</span>
+                  <span class="metric-value">AED 650M</span>
+                </div>
+                <div class="scenario-metric">
+                  <span class="metric-label">Revenue:</span>
+                  <span class="metric-value">AED 160M</span>
+                </div>
+                <div class="scenario-metric">
+                  <span class="metric-label">EBITDA:</span>
+                  <span class="metric-value">AED 48M (30%)</span>
+                </div>
+                <div class="scenario-metric">
+                  <span class="metric-label">Multiples:</span>
+                  <span class="text-sm">4.0x rev, 13.5x EBITDA</span>
+                </div>
+                
+                <div class="assumptions-list">
+                  <div class="assumption-item">• First-mover premium</div>
+                  <div class="assumption-item">• Accelerated market capture</div>
+                  <div class="assumption-item">• Strategic acquisition interest</div>
+                </div>
+              </div>
+            </div>
+            
+            <h4 class="font-semibold mb-2 mt-3 border-b-2 border-teal-400 pb-1">Sensitivity Analysis (±20% variation impact)</h4>
+            <table class="sensitivity-table">
+              <thead>
+                <tr>
+                  <th>Risk Factor</th>
+                  <th>Impact on Valuation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Revenue growth delay</td>
+                  <td class="impact-negative">-AED 75M</td>
+                </tr>
+                <tr>
+                  <td>EBITDA improvement miss (5pts vs 10pts)</td>
+                  <td class="impact-negative">-AED 100M</td>
+                </tr>
+                <tr>
+                  <td>Timeline extension (30 vs 24 months)</td>
+                  <td class="impact-negative">-AED 60M</td>
+                </tr>
+                <tr>
+                  <td>User adoption &lt;60%</td>
+                  <td class="impact-negative">-AED 125M</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-4 flex flex-col h-full">
+          <div class="content-box flex-grow">
+            <div style="height: 250px; margin-bottom: 15px;" role="img" aria-label="Scenario probability distribution chart">
+              <canvas id="scenarioChart" aria-hidden="true"></canvas>
+            </div>
+            
+            <div style="height: 150px;" role="img" aria-label="Sensitivity analysis impact chart">
+              <canvas id="sensitivityChart" aria-hidden="true"></canvas>
+            </div>
+            
+            <div class="weighted-outcome">
+              <div class="weighted-title">Probability-Weighted Outcome</div>
+              <div class="weighted-value">AED 485M</div>
+              <p class="text-sm mt-2">(2.4x increase)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Currently viewing slide 23: Risk-Adjusted Valuation Scenarios</span>
+  </div>
+  
+  <!-- Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1.5
+        }
+      });
+      
+      // Scenario Distribution Chart
+      const scenarioCtx = document.getElementById('scenarioChart');
+      if (scenarioCtx) {
+        const scenarioChart = new Chart(scenarioCtx.getContext('2d'), {
+          type: 'doughnut',
+          data: {
+            labels: ['Base Case (AED 500M)', 'Conservative (AED 400M)', 'Optimistic (AED 650M)'],
+            datasets: [{
+              data: [60, 25, 15],
+              backgroundColor: [
+                '#00C3CC',
+                'rgba(255, 230, 109, 0.8)',
+                'rgba(144, 238, 144, 0.8)'
+              ],
+              borderColor: [
+                '#00C3CC',
+                '#FFE66D',
+                '#90EE90'
+              ],
+              borderWidth: 2
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                position: 'bottom',
+                labels: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 10
+                  }
+                }
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(context) {
+                    return context.label + ': ' + context.raw + '% probability';
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      // Sensitivity Analysis Chart
+      const sensitivityCtx = document.getElementById('sensitivityChart');
+      if (sensitivityCtx) {
+        const sensitivityChart = new Chart(sensitivityCtx.getContext('2d'), {
+          type: 'bar',
+          data: {
+            labels: ['Revenue Delay', 'EBITDA Miss', 'Timeline Ext', 'Low Adoption'],
+            datasets: [{
+              label: 'Impact (AED M)',
+              data: [-75, -100, -60, -125],
+              backgroundColor: 'rgba(255, 107, 107, 0.7)',
+              borderColor: '#FF6B6B',
+              borderWidth: 2
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            indexAxis: 'y',
+            plugins: {
+              legend: {
+                display: false
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(context) {
+                    return 'AED ' + Math.abs(context.raw) + 'M impact';
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                beginAtZero: false,
+                max: 0,
+                min: -140,
+                title: {
+                  display: true,
+                  text: 'Valuation Impact (AED M)',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 10
+                  }
+                },
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 9
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              },
+              y: {
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 9
+                  }
+                },
+                grid: {
+                  display: false
+                }
+              }
+            }
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

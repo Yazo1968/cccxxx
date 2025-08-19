@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 14: Risk Analysis</title>
+  <meta name="description" content="High-level opportunity assessment showing significant unmet market demand in GCC construction technology services">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js needed for this slide -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+  
+  <!-- Page-specific styles -->
+  <style>
+    /* Page-specific styles */
+    .opportunity-point {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 8px;
+    }
+    
+    .opportunity-icon {
+      color: #00C3CC;
+      margin-right: 10px;
+      margin-top: 3px;
+      min-width: 16px;
+    }
+    
+    .validation-box {
+      background: rgba(30, 35, 40, 0.9);
+      color: white;
+      padding: 10px;
+      margin-top: 10px;
+    }
+    
+    .validation-title {
+      font-family: 'SF Pro Display', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #00C3CC;
+    }
+    
+    .validation-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    
+    .validation-icon {
+      color: #00C3CC;
+      margin-right: 8px;
+      min-width: 16px;
+    }
+    
+    .funnel-container {
+      position: relative;
+      height: 300px;
+      width: 100%;
+    }
+    
+    .funnel-section {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(30, 35, 40, 0.9);
+      border: 1px solid #00C3CC;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+    
+    .funnel-tam {
+      top: 0;
+      width: 100%;
+      height: 80px;
+      background: rgba(30, 35, 40, 0.7);
+    }
+    
+    .funnel-sam {
+      top: 90px;
+      width: 80%;
+      height: 70px;
+      background: rgba(30, 35, 40, 0.8);
+    }
+    
+    .funnel-som {
+      top: 170px;
+      width: 60%;
+      height: 60px;
+      background: rgba(0, 195, 204, 0.8);
+    }
+    
+    .funnel-label {
+      font-weight: 600;
+      font-size: 16px;
+    }
+    
+    .funnel-value {
+      font-size: 14px;
+      margin-top: 4px;
+    }
+    
+    .funnel-arrow {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #FFFFFF;
+      font-size: 20px;
+    }
+    
+    .funnel-arrow-1 {
+      top: 82px;
+    }
+    
+    .funnel-arrow-2 {
+      top: 162px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 14: Risk Analysis">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">High-Level Opportunity Assessment</h1>
+          <h2 class="subtitle">Significant Unmet Market Demand</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-12 gap-3" style="height: calc(100% - 90px);">
+        <div class="col-span-12 lg:col-span-6 flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            <p class="mb-2 text-sm">Initial market analysis reveals substantial opportunity for technology-enabled construction services in the GCC region. The combination of market size, low adoption rates, and accelerating demand creates ideal entry conditions.</p>
+            
+            <div class="flex-grow">
+              <div class="opportunity-point">
+                <span class="opportunity-icon"><i data-lucide="pie-chart" class="lucide-icon" aria-hidden="true"></i></span>
+                <div>
+                  <p class="text-sm"><span class="highlight">Technology Adoption Gap:</span> With only 5-32% adoption across segments, the GCC lags global averages by 40-50%. This gap represents <span class="highlight">AED 22.1B</span> in technology-enabled services potential, growing at 25% annually.</p>
+                </div>
+              </div>
+              
+              <div class="opportunity-point">
+                <span class="opportunity-icon"><i data-lucide="users" class="lucide-icon" aria-hidden="true"></i></span>
+                <div>
+                  <p class="text-sm"><span class="highlight">Client Demand Signals:</span> 73% of developers actively seek technology solutions but lack trusted implementation partners. RWA's client surveys indicate <span class="highlight">85%</span> interest in technology services from a known partner.</p>
+                </div>
+              </div>
+              
+              <div class="opportunity-point">
+                <span class="opportunity-icon"><i data-lucide="puzzle" class="lucide-icon" aria-hidden="true"></i></span>
+                <div>
+                  <p class="text-sm"><span class="highlight">Competitive Landscape:</span> Few credible players combine construction expertise with technology capabilities. Market fragmentation creates opportunity for integrated provider to capture significant share.</p>
+                </div>
+              </div>
+              
+              <div class="opportunity-point">
+                <span class="opportunity-icon"><i data-lucide="coins" class="lucide-icon" aria-hidden="true"></i></span>
+                <div>
+                  <p class="text-sm"><span class="highlight">Financial Projections:</span> Accelerated modeling indicates <span class="highlight">AED 44M</span> revenue achievement within 24 months through aggressive market capture. Early revenue generation in Month 6, break-even by Month 16, and strong profitability by Month 24.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="validation-box mt-auto">
+              <h3 class="validation-title">Validation Requirements:</h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+                <div class="validation-item">
+                  <span class="validation-icon"><i data-lucide="message-circle" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-xs">150-200 stakeholder interviews needed</p>
+                </div>
+                <div class="validation-item">
+                  <span class="validation-icon"><i data-lucide="tag" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-xs">Pricing model confirmation required</p>
+                </div>
+                <div class="validation-item">
+                  <span class="validation-icon"><i data-lucide="flask-conical" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-xs">Pilot implementations for proof points</p>
+                </div>
+                <div class="validation-item">
+                  <span class="validation-icon"><i data-lucide="binoculars" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-xs">Competitive response assessment critical</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-6 flex flex-col h-full">
+          <div class="content-box flex-grow flex flex-col">
+            <h3 class="text-lg font-semibold mb-2 border-b-2 border-teal-400 pb-1">Market Opportunity Funnel</h3>
+            
+            <div class="funnel-container mb-2 flex-grow" role="img" aria-label="Market opportunity funnel showing TAM of AED 22.1B, SAM of AED 5.5B, and SOM of AED 44M">
+              <div class="funnel-section funnel-tam">
+                <div>
+                  <div class="funnel-label">Total Addressable Market (TAM)</div>
+                  <div class="funnel-value">AED 22.1B Technology-Enabled Services</div>
+                </div>
+              </div>
+              
+              <div class="funnel-arrow funnel-arrow-1">
+                <i data-lucide="chevron-down" class="lucide-icon" aria-hidden="true"></i>
+              </div>
+              
+              <div class="funnel-section funnel-sam">
+                <div>
+                  <div class="funnel-label">Serviceable Available Market (SAM)</div>
+                  <div class="funnel-value">AED 5.5B Premium Segment</div>
+                </div>
+              </div>
+              
+              <div class="funnel-arrow funnel-arrow-2">
+                <i data-lucide="chevron-down" class="lucide-icon" aria-hidden="true"></i>
+              </div>
+              
+              <div class="funnel-section funnel-som">
+                <div>
+                  <div class="funnel-label">Serviceable Obtainable Market (SOM)</div>
+                  <div class="funnel-value">AED 44M (0.8% of SAM)</div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Accessible data table for screen readers -->
+            <table class="sr-only">
+              <caption>Market Opportunity Analysis</caption>
+              <thead>
+                <tr>
+                  <th>Market Level</th>
+                  <th>Value (AED)</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>TAM</td>
+                  <td>22.1B</td>
+                  <td>Total technology-enabled services market</td>
+                </tr>
+                <tr>
+                  <td>SAM</td>
+                  <td>5.5B</td>
+                  <td>Premium segment serviceable market</td>
+                </tr>
+                <tr>
+                  <td>SOM</td>
+                  <td>44M</td>
+                  <td>Obtainable market (0.8% of SAM)</td>
+                </tr>
+              </tbody>
+            </table>
+            
+            <div role="img" aria-label="Revenue projection chart showing growth from AED 8M in Year 1 to AED 22M in Year 3, totaling AED 44M">
+              <canvas id="revenueChart" aria-hidden="true" style="height: 220px; width: 100%;"></canvas>
+            </div>
+            
+            <!-- Accessible revenue data table for screen readers -->
+            <table class="sr-only">
+              <caption>Revenue Projection (AED Millions)</caption>
+              <thead>
+                <tr>
+                  <th>Year</th>
+                  <th>Revenue (AED Millions)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Year 1</td>
+                  <td>8M</td>
+                </tr>
+                <tr>
+                  <td>Year 2</td>
+                  <td>14M</td>
+                </tr>
+                <tr>
+                  <td>Year 3</td>
+                  <td>22M</td>
+                </tr>
+                <tr>
+                  <td>Total</td>
+                  <td>44M</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Slide 14: High-Level Opportunity Assessment - Significant Unmet Market Demand</span>
+  </div>
+  
+  <!-- Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1,
+          'width': 16,
+          'height': 16
+        }
+      });
+      
+      // Revenue projection chart
+      const ctx = document.getElementById('revenueChart');
+      if (ctx) {
+        const revenueChart = new Chart(ctx.getContext('2d'), {
+          type: 'bar',
+          data: {
+            labels: ['Year 1', 'Year 2', 'Year 3', 'Total'],
+            datasets: [{
+              label: 'Projected Revenue (AED Millions)',
+              data: [8, 14, 22, 44],
+              backgroundColor: [
+                'rgba(0, 195, 204, 0.4)',
+                'rgba(0, 195, 204, 0.6)',
+                'rgba(0, 195, 204, 0.8)',
+                '#00C3CC'
+              ],
+              borderColor: [
+                '#FFFFFF',
+                '#FFFFFF',
+                '#FFFFFF',
+                '#FFFFFF'
+              ],
+              borderWidth: 1
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              title: {
+                display: true,
+                text: 'Revenue Projection (AED Millions)',
+                color: '#FFFFFF',
+                font: {
+                  family: 'SF Pro Display',
+                  size: 14,
+                  weight: 'bold'
+                }
+              },
+              legend: {
+                display: false
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(context) {
+                    return 'AED ' + context.raw + 'M';
+                  }
+                }
+              }
+            },
+            scales: {
+              y: {
+                beginAtZero: true,
+                title: {
+                  display: true,
+                  text: 'AED Millions',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 12
+                  }
+                },
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display'
+                  },
+                  callback: function(value) {
+                    return 'AED ' + value + 'M';
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              },
+              x: {
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display'
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      
+      // Announce page load to screen readers
+      const announcement = document.getElementById('slide-announcement');
+      if (announcement) {
+        announcement.textContent = 'Slide 14: High-Level Opportunity Assessment - Significant Unmet Market Demand';
+      }
+    });
+  </script>
+</body>
+</html>

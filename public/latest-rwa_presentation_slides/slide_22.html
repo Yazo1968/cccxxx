@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 22: Market Evidence</title>
+  <meta name="description" content="Regional transformation success metrics showing GCC digital leaders achieve 10-40% EBITDA margin improvement">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js needed for this slide -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+  
+  <style>
+    .metric-box {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 2px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+    }
+    
+    .metric-primary {
+      background: var(--bg-quaternary);
+    }
+    
+    .metric-header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    
+    .metric-title {
+      font-family: 'SF Pro Display', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary-color);
+    }
+    
+    .metric-value {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin-bottom: 4px;
+    }
+    
+    .metric-label {
+      font-size: 10px;
+      color: #CCCCCC;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+    
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 11px;
+    }
+    
+    .comparison-table th {
+      background: var(--bg-quaternary);
+      color: white;
+      padding: 6px;
+      text-align: left;
+      font-size: 12px;
+      border: 1px solid var(--border-color);
+    }
+    
+    .comparison-table td {
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 11px;
+    }
+    
+    .premium-badge {
+      background: var(--primary-color);
+      color: #393E46;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-weight: 600;
+      font-size: 11px;
+    }
+    
+    .success-case {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      padding: 8px;
+      margin-bottom: 8px;
+      border-radius: 2px;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .success-company {
+      font-weight: 600;
+      font-size: 12px;
+      color: var(--primary-color);
+      margin-bottom: 4px;
+    }
+    
+    .success-metric {
+      font-size: 11px;
+      color: #CCCCCC;
+    }
+    
+    .evidence-summary {
+      background: rgba(0, 195, 204, 0.1);
+      border: 1px solid rgba(0, 195, 204, 0.3);
+      padding: 15px;
+      margin-top: 15px;
+      border-radius: 2px;
+      text-align: center;
+    }
+    
+    .evidence-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 5px;
+    }
+    
+    .evidence-value {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#navigation" class="skip-link">Skip to navigation</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 22: Market Evidence">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">Market Evidence</h1>
+          <h2 class="subtitle">Digital Transformation Success in GCC Region</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-12 gap-3" style="height: calc(100% - 90px);">
+        <div class="col-span-12 lg:col-span-8 flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            
+            <!-- Key Performance Metrics -->
+            <div class="grid grid-cols-4 gap-3 mb-3">
+              <div class="metric-box metric-primary">
+                <div class="metric-header">
+                  <div class="metric-title">EBITDA Multiple</div>
+                </div>
+                <div class="metric-value">31%</div>
+                <div class="metric-label">Higher Premium</div>
+              </div>
+              
+              <div class="metric-box">
+                <div class="metric-header">
+                  <div class="metric-title">Revenue Multiple</div>
+                </div>
+                <div class="metric-value">100%</div>
+                <div class="metric-label">Premium vs Traditional</div>
+              </div>
+              
+              <div class="metric-box">
+                <div class="metric-header">
+                  <div class="metric-title">Margin Improvement</div>
+                </div>
+                <div class="metric-value">15pts</div>
+                <div class="metric-label">EBITDA Increase</div>
+              </div>
+              
+              <div class="metric-box">
+                <div class="metric-header">
+                  <div class="metric-title">Revenue/Employee</div>
+                </div>
+                <div class="metric-value">55%</div>
+                <div class="metric-label">Higher Productivity</div>
+              </div>
+            </div>
+            
+            <!-- Performance Comparison Table -->
+            <h4 class="font-semibold mb-2 border-b-2 border-teal-400 pb-1">Performance Comparison</h4>
+            <table class="comparison-table flex-grow">
+              <thead>
+                <tr>
+                  <th>Performance Metric</th>
+                  <th>Traditional Firms</th>
+                  <th>Digital Leaders</th>
+                  <th>Premium</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="font-semibold">EBITDA Multiple</td>
+                  <td>9.5-10x</td>
+                  <td>12.5-13x</td>
+                  <td><span class="premium-badge">+31%</span></td>
+                </tr>
+                <tr>
+                  <td class="font-semibold">Revenue Multiple</td>
+                  <td>1.5-2x</td>
+                  <td>3.5-4x</td>
+                  <td><span class="premium-badge">+100%</span></td>
+                </tr>
+                <tr>
+                  <td class="font-semibold">EBITDA Margins</td>
+                  <td>15-20%</td>
+                  <td>25-35%</td>
+                  <td><span class="premium-badge">+10-15pts</span></td>
+                </tr>
+                <tr>
+                  <td class="font-semibold">Revenue per Employee</td>
+                  <td>AED 630K</td>
+                  <td>AED 975K</td>
+                  <td><span class="premium-badge">+55%</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-4 flex flex-col h-full">
+          <div class="content-box flex-grow">
+            <!-- EBITDA Comparison Chart -->
+            <div style="height: 180px; margin-bottom: 15px;" role="img" aria-label="EBITDA margin comparison chart">
+              <canvas id="marginChart" aria-hidden="true"></canvas>
+            </div>
+            
+            <!-- Regional Success Cases -->
+            <h4 class="font-semibold mb-2 border-b-2 border-teal-400 pb-1">Regional Success Cases</h4>
+            <div class="grid grid-cols-1 gap-2 mb-3">
+              <div class="success-case">
+                <div class="success-company">AECOM Middle East</div>
+                <div class="success-metric">16.7% EBITDA margins through digital operations</div>
+              </div>
+              
+              <div class="success-case">
+                <div class="success-company">KEO International</div>
+                <div class="success-metric">50% cost reduction via tech partnerships</div>
+              </div>
+              
+              <div class="success-case">
+                <div class="success-company">Khatib & Alami</div>
+                <div class="success-metric">Margin doubling through BIM implementation</div>
+              </div>
+            </div>
+            
+            <!-- Market Opportunity -->
+            <div class="evidence-summary">
+              <div class="evidence-title">GCC Market Opportunity</div>
+              <div class="evidence-value">$2.1B</div>
+              <p class="text-sm mt-2">17.5% annual growth</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Currently viewing slide 22: Market Evidence - Digital Transformation Success in GCC Region</span>
+  </div>
+  
+  <!-- Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1.5
+        }
+      });
+      
+      // EBITDA Margin Comparison Chart
+      const marginCtx = document.getElementById('marginChart');
+      if (marginCtx) {
+        const marginChart = new Chart(marginCtx.getContext('2d'), {
+          type: 'bar',
+          data: {
+            labels: ['Traditional Firms', 'Digital Leaders'],
+            datasets: [{
+              label: 'EBITDA Margins (%)',
+              data: [17.5, 30],
+              backgroundColor: [
+                'rgba(255, 255, 255, 0.7)',
+                'rgba(0, 195, 204, 0.8)'
+              ],
+              borderColor: [
+                '#FFFFFF',
+                '#00C3CC'
+              ],
+              borderWidth: 2
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                display: false
+              },
+              title: {
+                display: true,
+                text: 'EBITDA Margin Comparison',
+                color: '#FFFFFF',
+                font: {
+                  family: 'SF Pro Display',
+                  size: 14,
+                  weight: 'bold'
+                }
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(context) {
+                    return context.raw + '% EBITDA margin';
+                  }
+                }
+              }
+            },
+            scales: {
+              y: {
+                beginAtZero: true,
+                max: 35,
+                title: {
+                  display: true,
+                  text: 'EBITDA Margins (%)',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 12
+                  }
+                },
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  },
+                  callback: function(value) {
+                    return value + '%';
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              },
+              x: {
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  }
+                },
+                grid: {
+                  display: false
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      // Keyboard navigation
+      document.addEventListener('keydown', function(e) {
+        const currentSlide = 22;
+        const totalSlides = 25;
+        
+        switch(e.key) {
+          case 'ArrowLeft':
+            if (currentSlide > 1) {
+              window.location.href = './slide_21.html';
+            }
+            break;
+          case 'ArrowRight':
+            if (currentSlide < totalSlides) {
+              window.location.href = './slide_23.html';
+            }
+            break;
+          case 'Home':
+            e.preventDefault();
+            window.location.href = './slide_01.html';
+            break;
+          case 'End':
+            e.preventDefault();
+            window.location.href = './slide_25.html';
+            break;
+          case 'Escape':
+            window.location.href = './index.html';
+            break;
+          case '?':
+            e.preventDefault();
+            alert('Keyboard shortcuts:\\n' +
+                  '← Arrow Left: Previous slide\\n' +
+                  '→ Arrow Right: Next slide\\n' +
+                  'Home: First slide\\n' +
+                  'End: Last slide\\n' +
+                  'Escape: Return to index');
+            break;
+        }
+      });
+      
+      // Height reporting to parent iframe
+      function reportHeight() {
+        const height = Math.max(
+          document.body.scrollHeight,
+          document.body.offsetHeight,
+          document.documentElement.clientHeight,
+          document.documentElement.scrollHeight,
+          document.documentElement.offsetHeight
+        );
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage({
+            type: 'iframe-height',
+            height: height
+          }, '*');
+        }
+      }
+      
+      // Report height at multiple intervals
+      setTimeout(reportHeight, 50);
+      setTimeout(reportHeight, 150);
+      setTimeout(reportHeight, 300);
+      setTimeout(reportHeight, 500);
+      
+      // Announce page load to screen readers
+      const announcement = document.getElementById('slide-announcement');
+      if (announcement) {
+        announcement.textContent = 'Loaded slide 22: Market Evidence - Digital Transformation Success in GCC Region';
+      }
+    });
+  </script>
+</body>
+</html>

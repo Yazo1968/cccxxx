@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 17: Balanced Scorecard Impact</title>
+  <meta name="description" content="Balanced Scorecard Impact showing improvements across financial, customer, process, and learning perspectives within 24 months">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Page-specific styles -->
+  <style>
+    /* Page-specific styles */
+    .roadmap-container {
+      position: relative;
+      width: 100%;
+      height: 350px;
+      overflow: hidden;
+    }
+    
+    .roadmap-phase {
+      position: absolute;
+      width: 100%;
+      height: 80px;
+      display: flex;
+      align-items: center;
+    }
+    
+    .phase-label {
+      width: 120px;
+      text-align: right;
+      padding-right: 15px;
+      font-weight: 600;
+      font-size: 12px;
+      line-height: 1.2;
+    }
+    
+    .phase-timeline {
+      flex-grow: 1;
+      height: 30px;
+      position: relative;
+    }
+    
+    .timeline-bar {
+      position: absolute;
+      height: 100%;
+      background: rgba(30, 35, 40, 0.9);
+      border: 1px solid #00C3CC;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 11px;
+      padding: 0 8px;
+      text-align: center;
+      line-height: 1.1;
+    }
+    
+    .milestone-marker {
+      position: absolute;
+      top: -10px;
+      width: 2px;
+      height: 50px;
+      background: #00C3CC;
+    }
+    
+    .milestone-label {
+      position: absolute;
+      top: -30px;
+      transform: translateX(-50%);
+      font-size: 9px;
+      text-align: center;
+      width: 80px;
+      line-height: 1.1;
+    }
+    
+    .key-point {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 8px;
+    }
+    
+    .key-icon {
+      color: #00C3CC;
+      margin-right: 8px;
+      margin-top: 3px;
+      min-width: 16px;
+    }
+    
+    .timeline-scale {
+      position: absolute;
+      bottom: 0;
+      left: 120px;
+      right: 0;
+      height: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.5);
+    }
+    
+    .scale-marker {
+      position: absolute;
+      transform: translateX(-50%);
+    }
+    
+    .scale-tick {
+      width: 2px;
+      height: 10px;
+      background: #FFFFFF;
+      margin: 0 auto;
+    }
+    
+    .scale-label {
+      font-size: 10px;
+      text-align: center;
+      margin-top: 3px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 17: Implementation Strategy">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">Balanced Scorecard Impact</h1>
+          <h2 class="subtitle">Value Creation Across All Perspectives</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-12 gap-3" style="height: calc(100% - 90px);">
+        <div class="col-span-12 flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            <p class="mb-2 text-sm">The transformation strategy delivers measurable improvements across all balanced scorecard dimensions within 24 months, creating comprehensive organizational value that extends beyond financial metrics.</p>
+            
+            <div class="roadmap-container flex-grow" role="img" aria-label="Implementation roadmap showing three phases over 36 months with key milestones">
+              <!-- Phase 1: Foundation -->
+              <div class="roadmap-phase" style="top: 0;">
+                <div class="phase-label">Foundation<br/>(0-12 months)</div>
+                <div class="phase-timeline">
+                  <div class="timeline-bar" style="left: 0%; width: 25%;">
+                    Internal i5 Pilot
+                  </div>
+                  <div class="timeline-bar" style="left: 25%; width: 25%; background: rgba(30, 35, 40, 0.7);">
+                    Core Team Formation
+                  </div>
+                  <div class="timeline-bar" style="left: 50%; width: 25%; background: rgba(30, 35, 40, 0.8);">
+                    Client Pilot Programs
+                  </div>
+                  <div class="timeline-bar" style="left: 75%; width: 25%; background: rgba(30, 35, 40, 0.6);">
+                    Service Definition
+                  </div>
+                  
+                  <div class="milestone-marker" style="left: 33%;">
+                    <div class="milestone-label">First Internal System Live</div>
+                  </div>
+                  <div class="milestone-marker" style="left: 66%;">
+                    <div class="milestone-label">First Client Pilot Complete</div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Phase 2: Acceleration -->
+              <div class="roadmap-phase" style="top: 100px;">
+                <div class="phase-label">Acceleration<br/>(12-24 months)</div>
+                <div class="phase-timeline">
+                  <div class="timeline-bar" style="left: 0%; width: 33%; background: rgba(30, 35, 40, 0.7);">
+                    Full i5 Implementation
+                  </div>
+                  <div class="timeline-bar" style="left: 33%; width: 33%; background: rgba(30, 35, 40, 0.8);">
+                    RWA-Tech Launch
+                  </div>
+                  <div class="timeline-bar" style="left: 66%; width: 34%; background: rgba(30, 35, 40, 0.6);">
+                    Market Expansion
+                  </div>
+                  
+                  <div class="milestone-marker" style="left: 50%;">
+                    <div class="milestone-label">RWA-Tech Official Launch</div>
+                  </div>
+                  <div class="milestone-marker" style="left: 85%;">
+                    <div class="milestone-label">10 Active Clients</div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Phase 3: Expansion -->
+              <div class="roadmap-phase" style="top: 200px;">
+                <div class="phase-label">Expansion<br/>(24-36 months)</div>
+                <div class="phase-timeline">
+                  <div class="timeline-bar" style="left: 0%; width: 40%; background: rgba(30, 35, 40, 0.7);">
+                    Regional Expansion
+                  </div>
+                  <div class="timeline-bar" style="left: 40%; width: 35%; background: rgba(30, 35, 40, 0.8);">
+                    Service Portfolio Growth
+                  </div>
+                  <div class="timeline-bar" style="left: 75%; width: 25%; background: rgba(0, 195, 204, 0.8);">
+                    Strategic Partnerships
+                  </div>
+                  
+                  <div class="milestone-marker" style="left: 25%;">
+                    <div class="milestone-label">Saudi Arabia Entry</div>
+                  </div>
+                  <div class="milestone-marker" style="left: 60%;">
+                    <div class="milestone-label">AED 30M Revenue</div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Timeline Scale -->
+              <div class="timeline-scale">
+                <div class="scale-marker" style="left: 0%;">
+                  <div class="scale-tick"></div>
+                  <div class="scale-label">Month 0</div>
+                </div>
+                <div class="scale-marker" style="left: 25%;">
+                  <div class="scale-tick"></div>
+                  <div class="scale-label">Month 9</div>
+                </div>
+                <div class="scale-marker" style="left: 50%;">
+                  <div class="scale-tick"></div>
+                  <div class="scale-label">Month 18</div>
+                </div>
+                <div class="scale-marker" style="left: 75%;">
+                  <div class="scale-tick"></div>
+                  <div class="scale-label">Month 27</div>
+                </div>
+                <div class="scale-marker" style="left: 100%;">
+                  <div class="scale-tick"></div>
+                  <div class="scale-label">Month 36</div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Accessible roadmap data for screen readers -->
+            <table class="sr-only">
+              <caption>Implementation Roadmap</caption>
+              <thead>
+                <tr>
+                  <th>Phase</th>
+                  <th>Duration</th>
+                  <th>Key Activities</th>
+                  <th>Milestones</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Foundation</td>
+                  <td>0-12 months</td>
+                  <td>Internal i5 Pilot, Core Team Formation, Client Pilot Programs, Service Definition</td>
+                  <td>First Internal System Live, First Client Pilot Complete</td>
+                </tr>
+                <tr>
+                  <td>Acceleration</td>
+                  <td>12-24 months</td>
+                  <td>Full i5 Implementation, RWA-Tech Launch, Market Expansion</td>
+                  <td>RWA-Tech Official Launch, 10 Active Clients</td>
+                </tr>
+                <tr>
+                  <td>Expansion</td>
+                  <td>24-36 months</td>
+                  <td>Regional Expansion, Service Portfolio Growth, Strategic Partnerships</td>
+                  <td>Saudi Arabia Entry, AED 30M Revenue</td>
+                </tr>
+              </tbody>
+            </table>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+              <div>
+                <h3 class="text-base font-semibold mb-2 border-b-2 border-teal-400 pb-1">Key Success Factors</h3>
+                <div class="key-point">
+                  <span class="key-icon"><i data-lucide="user-check" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-sm">Early recruitment of technology leadership with enterprise platform experience</p>
+                </div>
+                <div class="key-point">
+                  <span class="key-icon"><i data-lucide="handshake" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-sm">Strategic technology partnerships established during foundation phase</p>
+                </div>
+              </div>
+              
+              <div>
+                <h3 class="text-base font-semibold mb-2 border-b-2 border-teal-400 pb-1">Critical Decision Points</h3>
+                <div class="key-point">
+                  <span class="key-icon"><i data-lucide="check-circle" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-sm">Month 12: Go/No-Go for RWA-Tech launch based on internal transformation results</p>
+                </div>
+                <div class="key-point">
+                  <span class="key-icon"><i data-lucide="check-circle" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-sm">Month 24: Regional expansion decision based on UAE market performance</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Slide 17: Implementation Strategy - Phased Transformation Approach</span>
+  </div>
+  
+  <!-- Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1,
+          'width': 16,
+          'height': 16
+        }
+      });
+      
+      
+      // Announce page load to screen readers
+      const announcement = document.getElementById('slide-announcement');
+      if (announcement) {
+        announcement.textContent = 'Slide 17: Implementation Strategy - Phased Transformation Approach';
+      }
+    });
+  </script>
+</body>
+</html>

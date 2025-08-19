@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 13: Financial Projections</title>
+  <meta name="description" content="Strategic advantages of the two-fold transformation model showing risk/return analysis and built-in mitigation strategies">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js needed for this slide -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+  
+  <!-- Page-specific styles -->
+  <style>
+    /* Page-specific styles */
+    .advantage-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .advantage-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    
+    .advantage-icon {
+      color: #00C3CC;
+      margin-right: 10px;
+      margin-top: 3px;
+      min-width: 16px;
+    }
+    
+    .advantage-title {
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+    
+    .risk-box {
+      background: rgba(30, 35, 40, 0.9);
+      color: white;
+      padding: 12px;
+      margin-top: 15px;
+    }
+    
+    .risk-title {
+      font-family: 'SF Pro Display', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #00C3CC;
+    }
+    
+    .risk-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 5px;
+    }
+    
+    .risk-icon {
+      color: #00C3CC;
+      margin-right: 10px;
+      min-width: 16px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 13: Financial Projections">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">Why This Approach Makes Sense</h1>
+          <h2 class="subtitle">Strategic Advantages of Two-Fold Model</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-12 gap-3" style="height: calc(100% - 90px);">
+        <div class="col-span-12 lg:col-span-7 flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            <p class="mb-2 text-sm">The dual transformation strategy aligns perfectly with RWA's strengths while addressing market opportunities. This approach minimizes risks while maximizing value creation potential.</p>
+            
+            <div class="flex-grow">
+              <div class="advantage-item">
+                <span class="advantage-icon"><i data-lucide="building" class="lucide-icon" aria-hidden="true"></i></span>
+                <div>
+                  <div class="advantage-title">Leverages Core Strengths</div>
+                  <p class="text-sm">RWA's domain expertise and client relationships provide immediate credibility for technology services. Existing reputation opens doors that pure technology startups cannot access.</p>
+                </div>
+              </div>
+              
+              <div class="advantage-item">
+                <span class="advantage-icon"><i data-lucide="shield-check" class="lucide-icon" aria-hidden="true"></i></span>
+                <div>
+                  <div class="advantage-title">Lower Risk Profile</div>
+                  <p class="text-sm">Integration and consulting services require less capital than software development while generating faster returns. Proven frameworks reduce implementation risk compared to creating new solutions.</p>
+                </div>
+              </div>
+              
+              <div class="advantage-item">
+                <span class="advantage-icon"><i data-lucide="workflow" class="lucide-icon" aria-hidden="true"></i></span>
+                <div>
+                  <div class="advantage-title">Multiple Revenue Streams</div>
+                  <p class="text-sm">Diversification across traditional services, internal efficiency gains, and new technology revenues creates resilience. Economic downturns affecting one stream are offset by others.</p>
+                </div>
+              </div>
+              
+              <div class="advantage-item">
+                <span class="advantage-icon"><i data-lucide="compass" class="lucide-icon" aria-hidden="true"></i></span>
+                <div>
+                  <div class="advantage-title">Future Positioning</div>
+                  <p class="text-sm">Establishes RWA for whatever direction the market evolves - whether toward full digitization or hybrid models. Flexibility to adapt strategy based on market response and competitive dynamics.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="risk-box mt-auto">
+              <h3 class="risk-title">Risk Mitigation Built-In:</h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+                <div class="risk-item">
+                  <span class="risk-icon"><i data-lucide="list-checks" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-sm">Phased Profit Utilization with validation gates</p>
+                </div>
+                <div class="risk-item">
+                  <span class="risk-icon"><i data-lucide="wrench" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-sm">Leverages existing capabilities</p>
+                </div>
+                <div class="risk-item">
+                  <span class="risk-icon"><i data-lucide="shuffle" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-sm">Multiple revenue sources</p>
+                </div>
+                <div class="risk-item">
+                  <span class="risk-icon"><i data-lucide="check-check" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-sm">Proven technology frameworks</p>
+                </div>
+                <div class="risk-item">
+                  <span class="risk-icon"><i data-lucide="door-open" class="lucide-icon" aria-hidden="true"></i></span>
+                  <p class="text-sm">Clear exit options at each phase</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-5 flex flex-col h-full">
+          <div class="content-box flex-grow">
+            <h3 class="text-lg font-semibold mb-2 border-b-2 border-teal-400 pb-2">Risk/Return Matrix</h3>
+            
+            <div role="img" aria-label="Risk/return matrix showing strategic positioning of different approaches">
+              <canvas id="riskReturnMatrix" aria-hidden="true" style="height: 350px; width: 100%;"></canvas>
+            </div>
+            
+            <!-- Accessible data table for screen readers -->
+            <table class="sr-only">
+              <caption>Risk/Return Analysis of Strategic Approaches</caption>
+              <thead>
+                <tr>
+                  <th>Strategy</th>
+                  <th>Risk Level</th>
+                  <th>Return Potential</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Comprehensive Two-Fold (Recommended)</td>
+                  <td>Medium-High</td>
+                  <td>High</td>
+                </tr>
+                <tr>
+                  <td>Strategic Partnership</td>
+                  <td>Medium</td>
+                  <td>Medium</td>
+                </tr>
+                <tr>
+                  <td>Incremental Adoption</td>
+                  <td>Low</td>
+                  <td>Low</td>
+                </tr>
+              </tbody>
+            </table>
+            
+            <div class="mt-3">
+              <p class="text-sm text-center">The two-fold approach offers the optimal balance of risk and return compared to alternatives, with built-in risk mitigation and higher potential upside.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Slide 13: Why This Approach Makes Sense - Strategic Advantages of Two-Fold Model</span>
+  </div>
+  
+  <!-- Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons if present
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons({
+          attrs: {
+            'stroke-width': 1,
+            'width': 16,
+            'height': 16
+          }
+        });
+      }
+      
+      // Risk/Return Matrix Chart
+      const ctx = document.getElementById('riskReturnMatrix');
+      if (ctx) {
+        const riskReturnMatrix = new Chart(ctx.getContext('2d'), {
+          type: 'scatter',
+          data: {
+            datasets: [
+              {
+                label: 'Comprehensive Two-Fold (Recommended)',
+                data: [{ x: 0.65, y: 0.85 }],
+                backgroundColor: '#00C3CC',
+                pointRadius: 15,
+                pointHoverRadius: 18
+              },
+              {
+                label: 'Strategic Partnership',
+                data: [{ x: 0.5, y: 0.55 }],
+                backgroundColor: '#FFFFFF',
+                pointRadius: 15,
+                pointHoverRadius: 18
+              },
+              {
+                label: 'Incremental Adoption',
+                data: [{ x: 0.3, y: 0.25 }],
+                backgroundColor: 'rgba(255, 255, 255, 0.5)',
+                pointRadius: 15,
+                pointHoverRadius: 18
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+              x: {
+                title: {
+                  display: true,
+                  text: 'Risk Level',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 14
+                  }
+                },
+                min: 0,
+                max: 1,
+                ticks: {
+                  callback: function(value) {
+                    if (value === 0) return 'Low';
+                    if (value === 0.5) return 'Medium';
+                    if (value === 1) return 'High';
+                    return '';
+                  },
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display'
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              },
+              y: {
+                title: {
+                  display: true,
+                  text: 'Return Potential',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 14
+                  }
+                },
+                min: 0,
+                max: 1,
+                ticks: {
+                  callback: function(value) {
+                    if (value === 0) return 'Low';
+                    if (value === 0.5) return 'Medium';
+                    if (value === 1) return 'High';
+                    return '';
+                  },
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display'
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              }
+            },
+            plugins: {
+              legend: {
+                position: 'bottom',
+                labels: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 12
+                  },
+                  boxWidth: 12
+                }
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(context) {
+                    let label = context.dataset.label || '';
+                    if (label) {
+                      label += ': ';
+                    }
+                    if (context.parsed.x !== null && context.parsed.y !== null) {
+                      const riskValue = context.parsed.x < 0.4 ? 'Low' : context.parsed.x < 0.7 ? 'Medium' : 'High';
+                      const returnValue = context.parsed.y < 0.4 ? 'Low' : context.parsed.y < 0.7 ? 'Medium' : 'High';
+                      label += `Risk: ${riskValue}, Return: ${returnValue}`;
+                    }
+                    return label;
+                  }
+                }
+              }
+            }
+          }
+        });
+        
+        // Add quadrant labels
+        const originalDraw = riskReturnMatrix.draw;
+        riskReturnMatrix.draw = function() {
+          originalDraw.apply(this, arguments);
+          
+          const chart = this;
+          const ctx = chart.ctx;
+          
+          ctx.save();
+          ctx.globalAlpha = 0.1;
+          
+          // Draw quadrant backgrounds
+          const chartArea = chart.chartArea;
+          const midX = chartArea.left + (chartArea.right - chartArea.left) * 0.5;
+          const midY = chartArea.top + (chartArea.bottom - chartArea.top) * 0.5;
+          
+          // High return, low risk (top left)
+          ctx.fillStyle = 'rgba(0, 195, 204, 0.5)';
+          ctx.fillRect(chartArea.left, chartArea.top, midX - chartArea.left, midY - chartArea.top);
+          
+          // High return, high risk (top right)
+          ctx.fillStyle = 'rgba(0, 195, 204, 0.3)';
+          ctx.fillRect(midX, chartArea.top, chartArea.right - midX, midY - chartArea.top);
+          
+          // Low return, low risk (bottom left)
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.2)';
+          ctx.fillRect(chartArea.left, midY, midX - chartArea.left, chartArea.bottom - midY);
+          
+          // Low return, high risk (bottom right)
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.1)';
+          ctx.fillRect(midX, midY, chartArea.right - midX, chartArea.bottom - midY);
+          
+          ctx.globalAlpha = 1.0;
+          
+          // Add quadrant labels
+          ctx.font = '12px "SF Pro Display"';
+          ctx.fillStyle = '#FFFFFF';
+          ctx.textAlign = 'center';
+          
+          ctx.fillText('IDEAL', midX - (midX - chartArea.left) / 2, midY - (midY - chartArea.top) / 2);
+          ctx.fillText('AGGRESSIVE', midX + (chartArea.right - midX) / 2, midY - (midY - chartArea.top) / 2);
+          ctx.fillText('CONSERVATIVE', midX - (midX - chartArea.left) / 2, midY + (chartArea.bottom - midY) / 2);
+          ctx.fillText('AVOID', midX + (chartArea.right - midX) / 2, midY + (chartArea.bottom - midY) / 2);
+          
+          ctx.restore();
+        };
+      }
+      
+      
+      // Announce page load to screen readers
+      const announcement = document.getElementById('slide-announcement');
+      if (announcement) {
+        announcement.textContent = 'Slide 13: Why This Approach Makes Sense - Strategic Advantages of Two-Fold Model';
+      }
+    });
+  </script>
+</body>
+</html>

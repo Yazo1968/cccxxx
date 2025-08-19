@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 16: Success Factors</title>
+  <meta name="description" content="Feasibility study proposal with comprehensive validation approach including market research, pilot implementation, and financial modeling">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js needed for this slide -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+  
+  <!-- Page-specific styles -->
+  <style>
+    /* Page-specific styles */
+    .phase-box {
+      background: rgba(30, 35, 40, 0.8);
+      border: 1px solid #00C3CC;
+      padding: 8px;
+      margin-bottom: 8px;
+    }
+    
+    .phase-title {
+      font-family: 'SF Pro Display', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      border-bottom: 2px solid #00C3CC;
+      padding-bottom: 3px;
+      display: flex;
+      align-items: center;
+    }
+    
+    .phase-icon {
+      color: #00C3CC;
+      margin-right: 8px;
+      min-width: 16px;
+    }
+    
+    .deliverable-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 2px;
+    }
+    
+    .deliverable-icon {
+      color: #00C3CC;
+      margin-right: 6px;
+      min-width: 16px;
+    }
+    
+    .timeline-container {
+      position: relative;
+      height: 40px;
+      margin: 5px 0;
+    }
+    
+    .timeline-line {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.5);
+      transform: translateY(-50%);
+    }
+    
+    .timeline-marker {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 12px;
+      height: 12px;
+      background: #00C3CC;
+      border: 2px solid #FFFFFF;
+      border-radius: 50%;
+    }
+    
+    .timeline-label {
+      position: absolute;
+      top: 75%;
+      transform: translateX(-50%);
+      font-size: 8px;
+      font-weight: 600;
+      text-align: center;
+      width: 50px;
+    }
+    
+    .timeline-milestone {
+      position: absolute;
+      bottom: 75%;
+      transform: translateX(-50%);
+      font-size: 8px;
+      text-align: center;
+      width: 70px;
+    }
+    
+    .budget-box {
+      background: rgba(30, 35, 40, 0.9);
+      color: white;
+      padding: 8px;
+      margin-top: 8px;
+    }
+    
+    .budget-title {
+      font-family: 'SF Pro Display', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #00C3CC;
+    }
+    
+    .budget-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 2px;
+    }
+    
+    .budget-label {
+      font-size: 12px;
+    }
+    
+    .budget-value {
+      font-size: 12px;
+      font-weight: 600;
+    }
+    
+    .budget-total {
+      border-top: 1px solid rgba(255, 255, 255, 0.3);
+      margin-top: 4px;
+      padding-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 16: Success Factors">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">Feasibility Study Proposal</h1>
+          <h2 class="subtitle">Comprehensive Validation Approach</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-12 gap-3" style="height: calc(100% - 90px);">
+        <div class="col-span-12 lg:col-span-7 flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            <p class="mb-2 text-sm">To validate the transformation concept and answer critical questions, we propose a structured feasibility study that minimizes risk while providing actionable insights for strategic decision-making.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2 mt-2 flex-grow">
+              <div class="phase-box">
+                <h3 class="phase-title">
+                  <span class="phase-icon"><i data-lucide="search" class="lucide-icon" aria-hidden="true"></i></span>
+                  Phase 1: Market Research
+                </h3>
+                <p class="text-xs">Comprehensive market analysis including 150+ stakeholder interviews and competitive landscape mapping.</p>
+                
+                <div class="mt-1">
+                  <div class="deliverable-item">
+                    <span class="deliverable-icon"><i data-lucide="file-text" class="lucide-icon" aria-hidden="true"></i></span>
+                    <p class="text-xs">Market Opportunity Report</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="phase-box">
+                <h3 class="phase-title">
+                  <span class="phase-icon"><i data-lucide="flask-conical" class="lucide-icon" aria-hidden="true"></i></span>
+                  Phase 2: Pilot Implementation
+                </h3>
+                <p class="text-xs">Deploy i5 Model components with 2-3 existing clients to validate technical approach.</p>
+                
+                <div class="mt-1">
+                  <div class="deliverable-item">
+                    <span class="deliverable-icon"><i data-lucide="file-text" class="lucide-icon" aria-hidden="true"></i></span>
+                    <p class="text-xs">Pilot Results Documentation</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="phase-box">
+                <h3 class="phase-title">
+                  <span class="phase-icon"><i data-lucide="coins" class="lucide-icon" aria-hidden="true"></i></span>
+                  Phase 3: Financial Modeling
+                </h3>
+                <p class="text-xs">Detailed financial analysis including Profit Utilization requirements and ROI calculations.</p>
+                
+                <div class="mt-1">
+                  <div class="deliverable-item">
+                    <span class="deliverable-icon"><i data-lucide="file-text" class="lucide-icon" aria-hidden="true"></i></span>
+                    <p class="text-xs">Financial Model & Profit Utilization Plan</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="phase-box">
+                <h3 class="phase-title">
+                  <span class="phase-icon"><i data-lucide="network" class="lucide-icon" aria-hidden="true"></i></span>
+                  Phase 4: Implementation Planning
+                </h3>
+                <p class="text-xs">Comprehensive roadmap including organizational structure and technology requirements.</p>
+                
+                <div class="mt-1">
+                  <div class="deliverable-item">
+                    <span class="deliverable-icon"><i data-lucide="file-text" class="lucide-icon" aria-hidden="true"></i></span>
+                    <p class="text-xs">Go/No-Go Decision Framework</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="timeline-container mt-auto" role="img" aria-label="Project timeline from Week 1 to Week 12 with key milestones">
+              <div class="timeline-line" style="left: 10%; right: 10%;"></div>
+              
+              <div class="timeline-marker" style="left: 10%;"></div>
+              <div class="timeline-label" style="left: 10%;">Week 1</div>
+              <div class="timeline-milestone" style="left: 10%;">Study Start</div>
+              
+              <div class="timeline-marker" style="left: 30%;"></div>
+              <div class="timeline-label" style="left: 30%;">Week 4</div>
+              <div class="timeline-milestone" style="left: 30%;">Market Research</div>
+              
+              <div class="timeline-marker" style="left: 50%;"></div>
+              <div class="timeline-label" style="left: 50%;">Week 8</div>
+              <div class="timeline-milestone" style="left: 50%;">Pilot Results</div>
+              
+              <div class="timeline-marker" style="left: 70%;"></div>
+              <div class="timeline-label" style="left: 70%;">Week 10</div>
+              <div class="timeline-milestone" style="left: 70%;">Financial Model</div>
+              
+              <div class="timeline-marker" style="left: 90%;"></div>
+              <div class="timeline-label" style="left: 90%;">Week 12</div>
+              <div class="timeline-milestone" style="left: 90%;">Final Decision</div>
+            </div>
+            
+            <!-- Accessible timeline data for screen readers -->
+            <table class="sr-only">
+              <caption>Project Timeline</caption>
+              <thead>
+                <tr>
+                  <th>Week</th>
+                  <th>Milestone</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Week 1</td>
+                  <td>Study Start</td>
+                </tr>
+                <tr>
+                  <td>Week 4</td>
+                  <td>Market Research Complete</td>
+                </tr>
+                <tr>
+                  <td>Week 8</td>
+                  <td>Pilot Results Available</td>
+                </tr>
+                <tr>
+                  <td>Week 10</td>
+                  <td>Financial Model Complete</td>
+                </tr>
+                <tr>
+                  <td>Week 12</td>
+                  <td>Final Decision Point</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          
+          <div class="budget-box">
+            <h3 class="budget-title">Feasibility Study Budget:</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+              <div class="budget-item">
+                <span class="budget-label">Market Research</span>
+                <span class="budget-value">AED 450,000</span>
+              </div>
+              <div class="budget-item">
+                <span class="budget-label">Pilot Implementation</span>
+                <span class="budget-value">AED 650,000</span>
+              </div>
+              <div class="budget-item">
+                <span class="budget-label">Financial Analysis</span>
+                <span class="budget-value">AED 200,000</span>
+              </div>
+              <div class="budget-item">
+                <span class="budget-label">Implementation Planning</span>
+                <span class="budget-value">AED 300,000</span>
+              </div>
+            </div>
+            <div class="budget-item budget-total">
+              <span class="budget-label">Total Profit Utilization</span>
+              <span class="budget-value highlight">AED 1,600,000</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-5 flex flex-col h-full">
+          <div class="content-box flex-grow flex flex-col">
+            <h3 class="text-lg font-semibold mb-2 border-b-2 border-teal-400 pb-1">Expected Outcomes</h3>
+            
+            <div class="flex-grow" role="img" aria-label="Confidence level improvement chart showing before and after study expectations">
+              <canvas id="outcomeChart" aria-hidden="true" style="height: 100%; width: 100%;"></canvas>
+            </div>
+            
+            <!-- Accessible data table for screen readers -->
+            <table class="sr-only">
+              <caption>Confidence Level Improvement</caption>
+              <thead>
+                <tr>
+                  <th>Validation Area</th>
+                  <th>Before Study (%)</th>
+                  <th>After Study (%)</th>
+                  <th>Improvement (%)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Market Validation</td>
+                  <td>30</td>
+                  <td>90</td>
+                  <td>60</td>
+                </tr>
+                <tr>
+                  <td>Technical Validation</td>
+                  <td>40</td>
+                  <td>85</td>
+                  <td>45</td>
+                </tr>
+                <tr>
+                  <td>Financial Validation</td>
+                  <td>25</td>
+                  <td>95</td>
+                  <td>70</td>
+                </tr>
+                <tr>
+                  <td>Implementation Plan</td>
+                  <td>20</td>
+                  <td>90</td>
+                  <td>70</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Slide 16: Success Factors - Feasibility Study Proposal</span>
+  </div>
+  
+  <!-- Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1,
+          'width': 16,
+          'height': 16
+        }
+      });
+      
+      // Expected outcomes chart
+      const ctx = document.getElementById('outcomeChart');
+      if (ctx) {
+        const outcomeChart = new Chart(ctx.getContext('2d'), {
+          type: 'bar',
+          data: {
+            labels: ['Market Validation', 'Technical Validation', 'Financial Validation', 'Implementation Plan'],
+            datasets: [{
+              label: 'Confidence Level Before Study',
+              data: [30, 40, 25, 20],
+              backgroundColor: 'rgba(255, 255, 255, 0.5)',
+              borderColor: '#FFFFFF',
+              borderWidth: 1
+            }, {
+              label: 'Expected Confidence Level After Study',
+              data: [90, 85, 95, 90],
+              backgroundColor: '#00C3CC',
+              borderColor: '#FFFFFF',
+              borderWidth: 1
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            indexAxis: 'y',
+            plugins: {
+              title: {
+                display: true,
+                text: 'Confidence Level Improvement (%)',
+                color: '#FFFFFF',
+                font: {
+                  family: 'SF Pro Display',
+                  size: 14,
+                  weight: 'bold'
+                }
+              },
+              legend: {
+                position: 'bottom',
+                labels: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  },
+                  boxWidth: 12
+                }
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(context) {
+                    return context.dataset.label + ': ' + context.raw + '%';
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                beginAtZero: true,
+                max: 100,
+                title: {
+                  display: true,
+                  text: 'Confidence Level (%)',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 12
+                  }
+                },
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display'
+                  },
+                  callback: function(value) {
+                    return value + '%';
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              },
+              y: {
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display'
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              }
+            }
+          }
+        });
+      }
+      
+      
+      // Announce page load to screen readers
+      const announcement = document.getElementById('slide-announcement');
+      if (announcement) {
+        announcement.textContent = 'Slide 16: Success Factors - Feasibility Study Proposal';
+      }
+    });
+  </script>
+</body>
+</html>

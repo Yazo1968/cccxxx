@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 20: Call to Action</title>
+  <meta name="description" content="Next steps for transformation with immediate action items, decision timeline, and go/no-go criteria for moving forward with the feasibility study">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js needed for this slide -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+  
+  <!-- Page-specific styles -->
+  <style>
+    .action-step {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 6px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .action-step:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    
+    .action-number {
+      background: #00C3CC;
+      color: #393E46;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 10px;
+      font-weight: 600;
+      border-radius: 50%;
+      min-width: 24px;
+    }
+    
+    .action-content {
+      flex-grow: 1;
+    }
+    
+    .action-title {
+      font-weight: 600;
+      margin-bottom: 2px;
+      font-size: 13px;
+    }
+    
+    .timeline-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    
+    .timeline-date {
+      width: 100px;
+      font-weight: 600;
+      text-align: right;
+      padding-right: 10px;
+      font-size: 12px;
+    }
+    
+    .timeline-marker {
+      width: 12px;
+      height: 12px;
+      background: #00C3CC;
+      border-radius: 50%;
+      margin-right: 10px;
+      min-width: 12px;
+    }
+    
+    .timeline-content {
+      font-size: 12px;
+    }
+    
+    .quote-box {
+      background: rgba(30, 35, 40, 0.9);
+      color: white;
+      padding: 10px;
+      position: relative;
+      margin-top: 10px;
+      border-radius: 4px;
+    }
+    
+    .quote-text {
+      font-style: italic;
+      margin-bottom: 6px;
+      padding-left: 15px;
+      padding-right: 15px;
+      font-size: 24px;
+    }
+    
+    .quote-author {
+      text-align: right;
+      font-weight: 600;
+      color: #00C3CC;
+      font-size: 11px;
+    }
+    
+    .quote-mark {
+      position: absolute;
+      font-size: 40px;
+      color: rgba(0, 195, 204, 0.2);
+      font-family: Georgia, serif;
+    }
+    
+    .quote-mark-left {
+      top: -10px;
+      left: 5px;
+    }
+    
+    .quote-mark-right {
+      bottom: -10px;
+      right: 5px;
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#navigation" class="skip-link">Skip to navigation</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 20: Call to Action">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">Call to Action</h1>
+          <h2 class="subtitle">Next Steps for Transformation</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-2 gap-3" style="height: calc(100% - 90px);">
+        <div class="flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            <p class="mb-1 text-xs">The proposed transformation strategy offers RWA a clear path to market leadership through technology enablement. To move forward, we recommend the following immediate actions:</p>
+            
+            <div class="flex-grow">
+              <div class="action-step">
+                <div class="action-number">1</div>
+                <div class="action-content">
+                  <div class="action-title">Approve Feasibility Study</div>
+                  <p class="text-xs">Authorize the AED 1.5-2M comprehensive 2-3 month accelerated study to validate market opportunity, technical approach, and financial projections.</p>
+                </div>
+              </div>
+              
+              <div class="action-step">
+                <div class="action-number">2</div>
+                <div class="action-content">
+                  <div class="action-title">Form Steering Committee</div>
+                  <p class="text-xs">Establish executive oversight committee with representation from operations, finance, and client services.</p>
+                </div>
+              </div>
+              
+              <div class="action-step">
+                <div class="action-number">3</div>
+                <div class="action-content">
+                  <div class="action-title">Initiate Client Conversations</div>
+                  <p class="text-xs">Begin confidential discussions with 5-7 key clients to gauge interest in technology services.</p>
+                </div>
+              </div>
+              
+              <div class="action-step">
+                <div class="action-number">4</div>
+                <div class="action-content">
+                  <div class="action-title">Engage Technology Partners</div>
+                  <p class="text-xs">Open preliminary discussions with potential technology partners to explore collaboration models.</p>
+                </div>
+              </div>
+            </div>
+            
+            <blockquote class="quote-box" role="complementary" aria-label="Strategic planning team quote">
+              <div class="quote-mark quote-mark-left" aria-hidden="true">"</div>
+              <p class="quote-text">The greatest risk today is not in taking bold action, but in maintaining the status quo while our market transforms around us. This proposal offers a balanced approach to seize the opportunity while managing implementation risk.</p>
+              <p class="quote-author">— Strategy Talk</p>
+              <div class="quote-mark quote-mark-right" aria-hidden="true">"</div>
+            </blockquote>
+          </div>
+        </div>
+        
+        <div class="flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            <h3 class="text-sm font-semibold mb-1 border-b-2 border-teal-400 pb-1">Decision Timeline</h3>
+            
+            <div class="mb-1">
+              <div class="timeline-item">
+                <div class="timeline-date">Week 1</div>
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">Feasibility study approval (2-3 months accelerated)</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Week 2</div>
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">Steering committee formation</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Week 4</div>
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">Initial client discussions complete</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Week 12</div>
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">Feasibility study results presentation</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Week 14</div>
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">Go/No-Go decision for full implementation</div>
+              </div>
+            </div>
+            
+            <h3 class="text-sm font-semibold mb-1 border-b-2 border-teal-400 pb-1">Decision Framework</h3>
+            
+            <div class="flex-grow" role="img" aria-label="Go/No-Go decision criteria radar chart showing minimum thresholds and target performance across five key areas">
+              <canvas id="decisionChart" aria-hidden="true" style="height: 100%; width: 100%;"></canvas>
+            </div>
+            
+            <!-- Accessible data table for screen readers -->
+            <table class="sr-only">
+              <caption>Go/No-Go Decision Criteria</caption>
+              <thead>
+                <tr>
+                  <th>Criteria</th>
+                  <th>Minimum Threshold (%)</th>
+                  <th>Target Performance (%)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Market Demand</td>
+                  <td>60</td>
+                  <td>80</td>
+                </tr>
+                <tr>
+                  <td>Technical Feasibility</td>
+                  <td>70</td>
+                  <td>85</td>
+                </tr>
+                <tr>
+                  <td>Financial Return</td>
+                  <td>65</td>
+                  <td>90</td>
+                </tr>
+                <tr>
+                  <td>Talent Availability</td>
+                  <td>60</td>
+                  <td>75</td>
+                </tr>
+                <tr>
+                  <td>Competitive Position</td>
+                  <td>55</td>
+                  <td>85</td>
+                </tr>
+              </tbody>
+            </table>
+            
+            <!-- Accessible timeline data for screen readers -->
+            <table class="sr-only">
+              <caption>Decision Timeline</caption>
+              <thead>
+                <tr>
+                  <th>Week</th>
+                  <th>Milestone</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Week 1</td>
+                  <td>Feasibility study approval</td>
+                </tr>
+                <tr>
+                  <td>Week 2</td>
+                  <td>Steering committee formation</td>
+                </tr>
+                <tr>
+                  <td>Week 4</td>
+                  <td>Initial client discussions complete</td>
+                </tr>
+                <tr>
+                  <td>Week 12</td>
+                  <td>Feasibility study results presentation</td>
+                </tr>
+                <tr>
+                  <td>Week 14</td>
+                  <td>Go/No-Go decision for full implementation</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Currently viewing slide 20 of 20: Call to Action - Next Steps for Transformation</span>
+  </div>
+  
+  <!-- Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1,
+          'width': 16,
+          'height': 16
+        }
+      });
+      
+      // Decision Framework Chart
+      const decisionCtx = document.getElementById('decisionChart').getContext('2d');
+      
+      const decisionChart = new Chart(decisionCtx, {
+        type: 'radar',
+        data: {
+          labels: [
+            'Market Demand',
+            'Technical Feasibility',
+            'Financial Return',
+            'Talent Availability',
+            'Competitive Position'
+          ],
+          datasets: [{
+            label: 'Minimum Threshold',
+            data: [60, 70, 65, 60, 55],
+            backgroundColor: 'rgba(255, 255, 255, 0.2)',
+            borderColor: '#FFFFFF',
+            borderWidth: 2,
+            pointBackgroundColor: '#FFFFFF',
+            pointRadius: 4
+          }, {
+            label: 'Target Performance',
+            data: [80, 85, 90, 75, 85],
+            backgroundColor: 'rgba(0, 195, 204, 0.2)',
+            borderColor: '#00C3CC',
+            borderWidth: 2,
+            pointBackgroundColor: '#00C3CC',
+            pointRadius: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            r: {
+              angleLines: {
+                display: true,
+                color: 'rgba(255, 255, 255, 0.1)'
+              },
+              suggestedMin: 0,
+              suggestedMax: 100,
+              ticks: {
+                stepSize: 20,
+                color: 'rgba(255, 255, 255, 0.7)',
+                font: {
+                  family: 'SF Pro Display',
+                  size: 10
+                },
+                backdropColor: 'transparent',
+                showLabelBackdrop: false,
+                callback: function(value) {
+                  return value + '%';
+                }
+              },
+              pointLabels: {
+                color: '#FFFFFF',
+                font: {
+                  family: 'SF Pro Display',
+                  size: 10
+                }
+              },
+              grid: {
+                color: 'rgba(255, 255, 255, 0.1)'
+              }
+            }
+          },
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                color: '#FFFFFF',
+                font: {
+                  family: 'SF Pro Display',
+                  size: 11
+                },
+                boxWidth: 12
+              }
+            },
+            title: {
+              display: true,
+              text: 'Go/No-Go Decision Criteria',
+              color: '#FFFFFF',
+              font: {
+                family: 'SF Pro Display',
+                size: 11,
+                weight: 'bold'
+              }
+            },
+            tooltip: {
+              callbacks: {
+                label: function(context) {
+                  return context.dataset.label + ': ' + context.raw + '%';
+                }
+              }
+            }
+          }
+        }
+      });
+      
+      // Keyboard navigation
+      document.addEventListener('keydown', function(e) {
+        const currentSlide = 20;
+        const totalSlides = 20;
+        
+        switch(e.key) {
+          case 'ArrowLeft':
+            if (currentSlide > 1) {
+              window.location.href = './slide_19.html';
+            }
+            break;
+          case 'ArrowRight':
+            // Last slide - no next slide
+            break;
+          case 'Home':
+            e.preventDefault();
+            window.location.href = './slide_01.html';
+            break;
+          case 'End':
+            e.preventDefault();
+            // Already on last slide
+            break;
+          case 'Escape':
+            window.location.href = './index.html';
+            break;
+          case '?':
+            e.preventDefault();
+            alert('Keyboard shortcuts:\n' +
+                  '← Arrow Left: Previous slide\n' +
+                  '→ Arrow Right: Next slide (disabled - last slide)\n' +
+                  'Home: First slide\n' +
+                  'End: Last slide (current slide)\n' +
+                  'Escape: Return to index');
+            break;
+        }
+      });
+      
+      // Height reporting to parent iframe
+      function reportHeight() {
+        const height = Math.max(
+          document.body.scrollHeight,
+          document.body.offsetHeight,
+          document.documentElement.clientHeight,
+          document.documentElement.scrollHeight,
+          document.documentElement.offsetHeight
+        );
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage({
+            type: 'iframe-height',
+            height: height
+          }, '*');
+        }
+      }
+      
+      // Report height at multiple intervals and after chart load
+      setTimeout(reportHeight, 50);
+      setTimeout(reportHeight, 150);
+      setTimeout(reportHeight, 300);
+      setTimeout(reportHeight, 500); // Additional timing for chart rendering
+      
+      // Announce page load to screen readers
+      const announcement = document.getElementById('slide-announcement');
+      if (announcement) {
+        announcement.textContent = 'Loaded slide 20 of 20: Call to Action - Next Steps for Transformation';
+      }
+    });
+  </script>
+</body>
+</html>

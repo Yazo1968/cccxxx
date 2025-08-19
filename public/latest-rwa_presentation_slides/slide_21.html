@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="iframe-height" content="750">
+  <title>RWA Transformation - Slide 21: Profit Utilization Strategy</title>
+  <meta name="description" content="Profit Utilization strategy showing 2.5x valuation uplift validated through digital transformation creating AED 300M value">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  
+  <!-- Shared styles -->
+  <link rel="stylesheet" href="../shared.css?v=5">
+  
+  <!-- External dependencies -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js needed for this slide -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+  
+  <style>
+    .valuation-box {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 2px;
+    }
+    
+    .valuation-title {
+      font-family: 'SF Pro Display', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--primary-color);
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 4px;
+    }
+    
+    .metric-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-size: 14px;
+      align-items: baseline;
+    }
+    
+    .metric-label {
+      font-weight: 500;
+      font-size: 13px;
+      color: #CCCCCC;
+    }
+    
+    .metric-value {
+      color: var(--primary-color);
+      font-weight: 600;
+      font-size: 16px;
+    }
+    
+    .premium-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 12px;
+    }
+    
+    .premium-table th {
+      background: var(--bg-quaternary);
+      color: white;
+      padding: 8px;
+      text-align: left;
+      font-size: 13px;
+      border: 1px solid var(--border-color);
+    }
+    
+    .premium-table td {
+      padding: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 12px;
+    }
+    
+    .highlight-box {
+      background: rgba(0, 195, 204, 0.1);
+      border: 1px solid rgba(0, 195, 204, 0.3);
+      padding: 12px;
+      margin: 12px 0;
+      border-radius: 2px;
+    }
+    
+    .risk-warning {
+      background: rgba(255, 107, 107, 0.1);
+      border: 1px solid rgba(255, 107, 107, 0.3);
+      padding: 10px;
+      margin-top: 12px;
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Links -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#navigation" class="skip-link">Skip to navigation</a>
+  
+  <!-- Main Content -->
+  <main id="main-content" role="main" aria-label="Slide 21: Profit Utilization Strategy">
+    <div class="slide-container p-5">
+      <div class="grid grid-cols-12 gap-3 mb-2">
+        <div class="col-span-12">
+          <h1 class="title">Profit Utilization Strategy - 2.5x Valuation Uplift Validated</h1>
+          <h2 class="subtitle">Digital Transformation Creates AED 300M Value in 24 Months</h2>
+        </div>
+      </div>
+      
+      <div class="grid grid-cols-12 gap-3" style="height: calc(100% - 90px);">
+        <div class="col-span-12 lg:col-span-7 flex flex-col">
+          <div class="content-box flex-grow flex flex-col">
+            
+            <div class="grid grid-cols-2 gap-3 flex-grow">
+              <div class="valuation-box">
+                <h3 class="valuation-title">Current State Analysis</h3>
+                <div class="metric-row">
+                  <span class="metric-label">Valuation:</span>
+                  <span class="metric-value">AED 200M</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">Revenue Multiple:</span>
+                  <span class="metric-value">2x on AED 100M</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">EBITDA:</span>
+                  <span class="metric-value">AED 20M (20%)</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">Position:</span>
+                  <span class="text-sm">Traditional</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">Risk:</span>
+                  <span class="text-red-400 text-sm">5-15% erosion</span>
+                </div>
+              </div>
+              
+              <div class="valuation-box">
+                <h3 class="valuation-title">Transformation Value Creation</h3>
+                <div class="metric-row">
+                  <span class="metric-label">Target Valuation:</span>
+                  <span class="metric-value">AED 500M by Month 24</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">Required:</span>
+                  <span class="metric-value">AED 29.5M (14.75%)</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">ROI:</span>
+                  <span class="metric-value">10.2x on capital</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">IRR:</span>
+                  <span class="metric-value">87% (5.8x hurdle rate)</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">Validation:</span>
+                  <span class="text-sm">3 methodologies</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="highlight-box">
+              <h4 class="font-semibold mb-2 text-white">Research-Validated Premiums:</h4>
+              <table class="premium-table">
+                <tbody>
+                  <tr>
+                    <td class="font-semibold">Tech-enabled firms:</td>
+                    <td class="metric-value">40-80% EBITDA multiple premiums</td>
+                  </tr>
+                  <tr>
+                    <td class="font-semibold">Revenue multiples:</td>
+                    <td class="metric-value">2x → 3.5-4x increase</td>
+                  </tr>
+                  <tr>
+                    <td class="font-semibold">Digital leaders:</td>
+                    <td class="metric-value">176% higher P/E ratios</td>
+                  </tr>
+                  <tr>
+                    <td class="font-semibold">GCC market growth:</td>
+                    <td class="metric-value">25.7% CAGR vs 4.9% traditional</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-5 flex flex-col h-full">
+          <div class="content-box flex-grow">
+            <h3 class="text-base font-semibold mb-2 border-b-2 border-teal-400 pb-1">Board Decision Required</h3>
+            
+            <div class="space-y-4">
+              <div class="valuation-box">
+                <div class="flex items-center mb-2">
+                  <i data-lucide="check-circle" class="text-teal-400 mr-2" style="width: 16px; height: 16px;"></i>
+                  <span class="font-semibold">Phase 1 Approval</span>
+                </div>
+                <p class="text-sm">AED 8.5M immediate deployment</p>
+              </div>
+              
+              <div class="valuation-box">
+                <div class="flex items-center mb-2">
+                  <i data-lucide="user-plus" class="text-teal-400 mr-2" style="width: 16px; height: 16px;"></i>
+                  <span class="font-semibold">Leadership Recruitment</span>
+                </div>
+                <p class="text-sm">Authorize CTO/Tech leadership recruitment</p>
+              </div>
+              
+              <div class="valuation-box">
+                <div class="flex items-center mb-2">
+                  <i data-lucide="clock" class="text-teal-400 mr-2" style="width: 16px; height: 16px;"></i>
+                  <span class="font-semibold">Timeline Commitment</span>
+                </div>
+                <p class="text-sm">24-month accelerated timeline</p>
+              </div>
+            </div>
+            
+            <div style="height: 200px; margin-top: 20px;" role="img" aria-label="Valuation growth chart showing progression from AED 200M to AED 500M over 24 months">
+              <canvas id="valuationChart" aria-hidden="true"></canvas>
+            </div>
+            
+            <div class="risk-warning">
+              <div class="flex items-center mb-2">
+                <i data-lucide="alert-triangle" class="text-red-400 mr-2" style="width: 16px; height: 16px;"></i>
+                <span class="font-semibold text-red-400">Risk Warning</span>
+              </div>
+              <p class="text-sm">Without action, 15-20% valuation erosion likely within 18 months</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <!-- Screen reader announcements -->
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
+    <span id="slide-announcement">Currently viewing slide 21: Profit Utilization Strategy - 2.5x Valuation Uplift Validated</span>
+  </div>
+  
+  <!-- Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize Lucide icons
+      lucide.createIcons({
+        attrs: {
+          'stroke-width': 1.5
+        }
+      });
+      
+      // Initialize the valuation growth chart
+      const ctx = document.getElementById('valuationChart');
+      if (ctx) {
+        const valuationChart = new Chart(ctx.getContext('2d'), {
+          type: 'line',
+          data: {
+            labels: ['Current', 'Month 6', 'Month 12', 'Month 18', 'Month 24'],
+            datasets: [{
+              label: 'Base Case',
+              data: [200, 270, 350, 425, 500],
+              backgroundColor: 'rgba(0, 195, 204, 0.2)',
+              borderColor: '#00C3CC',
+              borderWidth: 3,
+              pointBackgroundColor: '#00C3CC',
+              pointRadius: 6,
+              pointHoverRadius: 8,
+              tension: 0.3
+            }, {
+              label: 'Conservative',
+              data: [200, 240, 280, 320, 360],
+              backgroundColor: 'rgba(156, 163, 175, 0.2)',
+              borderColor: '#9CA3AF',
+              borderWidth: 2,
+              pointBackgroundColor: '#9CA3AF',
+              pointRadius: 4,
+              pointHoverRadius: 6,
+              tension: 0.3,
+              borderDash: [5, 5]
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                display: true,
+                position: 'top',
+                labels: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  },
+                  usePointStyle: true,
+                  padding: 15
+                }
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(context) {
+                    return 'AED ' + context.raw + 'M';
+                  }
+                }
+              }
+            },
+            scales: {
+              y: {
+                beginAtZero: false,
+                min: 180,
+                max: 520,
+                title: {
+                  display: true,
+                  text: 'Valuation (AED M)',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 12
+                  }
+                },
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  },
+                  callback: function(value) {
+                    return 'AED ' + value + 'M';
+                  }
+                },
+                grid: {
+                  color: 'rgba(255, 255, 255, 0.1)'
+                }
+              },
+              x: {
+                title: {
+                  display: true,
+                  text: 'Timeline',
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 12
+                  }
+                },
+                ticks: {
+                  color: '#FFFFFF',
+                  font: {
+                    family: 'SF Pro Display',
+                    size: 11
+                  }
+                },
+                grid: {
+                  display: false
+                }
+              }
+            }
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
